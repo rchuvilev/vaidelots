@@ -1,0 +1,59 @@
+# vaidelots
+
+Storage for portable **Agent Skills** — self-contained folders of instructions
+and resources that an agent loads on demand.
+
+Skills here are **universal**, not tied to any single host application. A skill
+is a directory containing a `SKILL.md` with YAML frontmatter, plus optional
+bundled resources.
+
+## Layout
+
+```
+cli-tools/      skills that drive command-line tools
+swm-model/      skills for SWM model work
+mcp-servers/    skills for Model Context Protocol servers
+3rd-party/      skills vendored from external sources
+```
+
+Each category holds one directory per skill:
+
+```
+<category>/<skill-name>/
+├── SKILL.md          # required: frontmatter + instructions
+├── references/       # optional: docs read on demand
+├── scripts/          # optional: executable helpers
+└── assets/           # optional: templates, fixtures
+```
+
+## SKILL.md format
+
+```markdown
+---
+name: skill-name
+description: What it does and when to use it. This is the primary
+  triggering mechanism, so be specific about the situations that
+  should activate the skill.
+---
+
+# Skill Name
+
+Instructions for the agent.
+```
+
+`name` and `description` are required. `description` is what an agent matches
+against to decide whether to load the skill, so write it to describe both the
+capability and its trigger conditions.
+
+## Conventions
+
+- One skill per directory; the directory name is the skill identifier.
+- Keep `SKILL.md` focused — move long material into `references/` and link it,
+  so the agent reads it only when needed.
+- Skills in `3rd-party/` keep their upstream licence and attribution.
+
+## Portability note
+
+Some hosts discover skills only at the top level of a skills directory and do
+not recurse into category folders. When installing into such a host, link or
+copy the individual skill directory rather than a category directory.
