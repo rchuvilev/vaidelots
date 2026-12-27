@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-12-22T15:23:35Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 44,
+    "kind": "collection",
+    "paths": [
+      "12_Days_Of_Agents/ad-spend-check/SKILL.md",
+      "12_Days_Of_Agents/checkout-testing/SKILL.md",
+      "12_Days_Of_Agents/compare-vendors/SKILL.md",
+      "12_Days_Of_Agents/competitor-prices/SKILL.md",
+      "12_Days_Of_Agents/conversion-check/SKILL.md",
+      "12_Days_Of_Agents/find-leads/SKILL.md",
+      "12_Days_Of_Agents/form-outreach/SKILL.md",
+      "12_Days_Of_Agents/listing-fixes/SKILL.md",
+      "12_Days_Of_Agents/review-alerts/SKILL.md",
+      "12_Days_Of_Agents/search-console-check/SKILL.md",
+      "12_Days_Of_Agents/social-inbox/SKILL.md",
+      "12_Days_Of_Agents/website-edits/SKILL.md",
+      "Hire_Your_Agency/hire-your-agency/SKILL.md",
+      "plugins/tinyfish/skills/agent/SKILL.md",
+      "plugins/tinyfish/skills/doctor/SKILL.md",
+      "plugins/tinyfish/skills/feedback/SKILL.md",
+      "plugins/tinyfish/skills/fetch/SKILL.md",
+      "plugins/tinyfish/skills/search/SKILL.md",
+      "skills/academic-research-mapper/SKILL.md",
+      "skills/company-hiring-intel/SKILL.md",
+      "skills/competitor-update/SKILL.md",
+      "skills/dep-security/SKILL.md",
+      "skills/dev-pain-finder/SKILL.md",
+      "skills/enrich-excel/SKILL.md",
+      "skills/freelance-gig-finder/SKILL.md",
+      "…and 19 more"
+    ]
+  }
 }

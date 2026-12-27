@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-12-25T19:50:35Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 232,
+    "kind": "collection",
+    "paths": [
+      "plugins/aws-agents-for-devsecops/skills/analyzing-release-readiness/SKILL.md",
+      "plugins/aws-agents-for-devsecops/skills/chatting-with-aws-ops-agent/SKILL.md",
+      "plugins/aws-agents-for-devsecops/skills/coordinating-multi-space-ops-agent/SKILL.md",
+      "plugins/aws-agents-for-devsecops/skills/diff-scanning-with-aws-security-agent/SKILL.md",
+      "plugins/aws-agents-for-devsecops/skills/investigating-incidents-with-aws-ops-agent/SKILL.md",
+      "plugins/aws-agents-for-devsecops/skills/pentesting-with-aws-security-agent/SKILL.md",
+      "plugins/aws-agents-for-devsecops/skills/remediating-with-aws-security-agent/SKILL.md",
+      "plugins/aws-agents-for-devsecops/skills/running-release-tests/SKILL.md",
+      "plugins/aws-agents-for-devsecops/skills/scanning-with-aws-security-agent/SKILL.md",
+      "plugins/aws-agents-for-devsecops/skills/setup-ops-agent/SKILL.md",
+      "plugins/aws-agents-for-devsecops/skills/setup-security-agent/SKILL.md",
+      "plugins/aws-agents-for-devsecops/skills/setup/SKILL.md",
+      "plugins/aws-agents-for-devsecops/skills/threat-modeling-with-aws-security-agent/SKILL.md",
+      "plugins/aws-agents/skills/agents-build/SKILL.md",
+      "plugins/aws-agents/skills/agents-connect/SKILL.md",
+      "plugins/aws-agents/skills/agents-debug/SKILL.md",
+      "plugins/aws-agents/skills/agents-deploy/SKILL.md",
+      "plugins/aws-agents/skills/agents-get-started/SKILL.md",
+      "plugins/aws-agents/skills/agents-harden/SKILL.md",
+      "plugins/aws-agents/skills/agents-optimize/SKILL.md",
+      "plugins/aws-agents/skills/agents-pay/SKILL.md",
+      "plugins/aws-context/skills/aws-context/SKILL.md",
+      "plugins/aws-continuum/skills/continuum-fix/SKILL.md",
+      "plugins/aws-continuum/skills/continuum-setup/SKILL.md",
+      "plugins/aws-continuum/skills/continuum-status/SKILL.md",
+      "…and 207 more"
+    ]
+  }
 }

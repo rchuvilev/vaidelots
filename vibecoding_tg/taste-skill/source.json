@@ -19,5 +19,28 @@
     "archived": false,
     "lastPush": "2026-12-27T07:00:33Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 17,
+    "kind": "collection",
+    "paths": [
+      "skills/taste-copywriting/SKILL.md",
+      "skills/taste-skill/SKILL.md",
+      "skills/taste-skill/subskills/brand-mark/SKILL.md",
+      "skills/taste-skill/subskills/character/SKILL.md",
+      "skills/taste-skill/subskills/data-picture/SKILL.md",
+      "skills/taste-skill/subskills/illustrate/SKILL.md",
+      "skills/taste-skill/subskills/image-direction/SKILL.md",
+      "skills/taste-skill/subskills/index/SKILL.md",
+      "skills/taste-skill/subskills/mascot/SKILL.md",
+      "skills/taste-skill/subskills/objects/SKILL.md",
+      "skills/taste-skill/subskills/operations/SKILL.md",
+      "skills/taste-skill/subskills/photographic/SKILL.md",
+      "skills/taste-skill/subskills/print/SKILL.md",
+      "skills/taste-skill/subskills/signal/SKILL.md",
+      "skills/taste-skill/subskills/space/SKILL.md",
+      "skills/taste-skill/subskills/type/SKILL.md",
+      "skills/taste-skill/subskills/workspace/SKILL.md"
+    ]
+  }
 }

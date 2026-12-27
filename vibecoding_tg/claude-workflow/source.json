@@ -19,5 +19,25 @@
     "archived": false,
     "lastPush": "2026-10-06T12:14:28Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 14,
+    "kind": "collection",
+    "paths": [
+      "skills/analyzing-projects/SKILL.md",
+      "skills/convex-backend/SKILL.md",
+      "skills/database-design/SKILL.md",
+      "skills/designing-apis/SKILL.md",
+      "skills/designing-architecture/SKILL.md",
+      "skills/designing-tests/SKILL.md",
+      "skills/devops-infrastructure/SKILL.md",
+      "skills/error-handling/SKILL.md",
+      "skills/managing-git/SKILL.md",
+      "skills/optimizing-performance/SKILL.md",
+      "skills/parallel-execution/SKILL.md",
+      "skills/security-patterns/SKILL.md",
+      "skills/vercel-react-best-practices/SKILL.md",
+      "skills/web-design-guidelines/SKILL.md"
+    ]
+  }
 }

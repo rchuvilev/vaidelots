@@ -19,5 +19,14 @@
     "archived": true,
     "lastPush": "2026-10-24T15:23:36Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 3,
+    "kind": "collection",
+    "paths": [
+      "landingpage/public/SKILL.md",
+      "src/server/api/go/configs/skill_templates/daily-logs/SKILL.md",
+      "src/server/api/go/configs/skill_templates/user-general-facts/SKILL.md"
+    ]
+  }
 }

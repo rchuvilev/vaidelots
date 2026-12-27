@@ -19,5 +19,14 @@
     "archived": false,
     "lastPush": "2026-01-23T16:30:42Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 3,
+    "kind": "collection",
+    "paths": [
+      "skills/manim-composer/SKILL.md",
+      "skills/manimce-best-practices/SKILL.md",
+      "skills/manimgl-best-practices/SKILL.md"
+    ]
+  }
 }

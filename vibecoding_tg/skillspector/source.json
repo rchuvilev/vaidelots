@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-12-18T19:04:22Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 34,
+    "kind": "collection",
+    "paths": [
+      "skills/skill-inspector/SKILL.md",
+      "tests/fixtures/as3_self_reference/SKILL.md",
+      "tests/fixtures/e2_shell_env_harvest/SKILL.md",
+      "tests/fixtures/malicious_skill/SKILL.md",
+      "tests/fixtures/mcp_clean_skill/SKILL.md",
+      "tests/fixtures/mcp_mismatched_skill/SKILL.md",
+      "tests/fixtures/mcp_overprivileged_skill/SKILL.md",
+      "tests/fixtures/mcp_poisoned_tool/SKILL.md",
+      "tests/fixtures/mcp_underdeclared_skill/SKILL.md",
+      "tests/fixtures/pe3_bare_keyring/SKILL.md",
+      "tests/fixtures/safe_skill/SKILL.md",
+      "tests/fixtures/sdi/sdi1_mismatch/SKILL.md",
+      "tests/fixtures/sdi/sdi2_inappropriate/SKILL.md",
+      "tests/fixtures/sdi/sdi3_scope_creep/SKILL.md",
+      "tests/fixtures/sdi/sdi4_divergence/SKILL.md",
+      "tests/fixtures/sdi/sdi_clean/SKILL.md",
+      "tests/fixtures/sqp/sqp1_clean/SKILL.md",
+      "tests/fixtures/sqp/sqp1_vague_triggers/SKILL.md",
+      "tests/fixtures/sqp/sqp2_clean/SKILL.md",
+      "tests/fixtures/sqp/sqp2_missing_warnings/SKILL.md",
+      "tests/fixtures/sqp/sqp2_tool_catalog_clean/SKILL.md",
+      "tests/fixtures/sqp/sqp2_tool_descriptive_step/SKILL.md",
+      "tests/fixtures/sqp/sqp2_tool_instructed/SKILL.md",
+      "tests/fixtures/sqp/sqp3_clean/SKILL.md",
+      "tests/fixtures/sqp/sqp3_forced_language/SKILL.md",
+      "…and 9 more"
+    ]
+  }
 }

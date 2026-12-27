@@ -20,5 +20,19 @@
     "archived": false,
     "lastPush": "2026-07-21T22:42:21Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 8,
+    "kind": "collection",
+    "paths": [
+      "plugins/image-generator/skills/image-generator/SKILL.md",
+      "plugins/learn/skills/learn/SKILL.md",
+      "plugins/lesson-generator/skills/lesson-generator/SKILL.md",
+      "plugins/llm-council/skills/llm-council/SKILL.md",
+      "plugins/survey-generator/skills/survey-generator/SKILL.md",
+      "plugins/wiki-builder/skills/wiki-builder/SKILL.md",
+      "plugins/x-agent-intelligence/skills/x-agent-intelligence/SKILL.md",
+      "plugins/youtube-notetaker/skills/youtube-notetaker/SKILL.md"
+    ]
+  }
 }

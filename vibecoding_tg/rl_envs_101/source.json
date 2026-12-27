@@ -19,5 +19,28 @@
     "archived": false,
     "lastPush": "2026-12-22T18:02:16Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 17,
+    "kind": "collection",
+    "paths": [
+      ".claude/skills/generate-nemo-gym-env/SKILL.md",
+      ".claude/skills/generate-openenv-env/SKILL.md",
+      ".claude/skills/generate-ors-env/SKILL.md",
+      ".claude/skills/generate-verifiers-env/SKILL.md",
+      ".claude/skills/rl-env-from-description/SKILL.md",
+      "content/articles/geoguesser/.ai/skills/article-frontmatter/SKILL.md",
+      "content/articles/geoguesser/.ai/skills/create-html-embed/SKILL.md",
+      "content/articles/geoguesser/.ai/skills/deploy-to-hf-spaces/SKILL.md",
+      "content/articles/multi-harness-rl/.ai/skills/article-frontmatter/SKILL.md",
+      "content/articles/multi-harness-rl/.ai/skills/create-html-embed/SKILL.md",
+      "content/articles/multi-harness-rl/.ai/skills/deploy-to-hf-spaces/SKILL.md",
+      "content/articles/rl-environments-guide/.ai/skills/article-frontmatter/SKILL.md",
+      "content/articles/rl-environments-guide/.ai/skills/create-html-embed/SKILL.md",
+      "content/articles/rl-environments-guide/.ai/skills/deploy-to-hf-spaces/SKILL.md",
+      "content/articles/simulation-rl-environments/.ai/skills/article-frontmatter/SKILL.md",
+      "content/articles/simulation-rl-environments/.ai/skills/create-html-embed/SKILL.md",
+      "content/articles/simulation-rl-environments/.ai/skills/deploy-to-hf-spaces/SKILL.md"
+    ]
+  }
 }

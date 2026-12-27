@@ -19,5 +19,13 @@
     "archived": false,
     "lastPush": "2026-12-27T07:27:37Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 2,
+    "kind": "collection",
+    "paths": [
+      "skills/add/SKILL.md",
+      "skills/turborepo/SKILL.md"
+    ]
+  }
 }

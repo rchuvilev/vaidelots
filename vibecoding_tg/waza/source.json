@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-12-26T04:32:41Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 41,
+    "kind": "collection",
+    "paths": [
+      ".copilot/skills/squad-commands/SKILL.md",
+      ".github/skills/agent-collaboration/SKILL.md",
+      ".github/skills/azd-publish/SKILL.md",
+      ".github/skills/coordinator-init-mode/SKILL.md",
+      ".github/skills/coordinator-response-mode/SKILL.md",
+      ".github/skills/coordinator-source-of-truth/SKILL.md",
+      ".github/skills/cross-squad-communication/SKILL.md",
+      ".github/skills/cross-squad/SKILL.md",
+      ".github/skills/error-recovery/SKILL.md",
+      ".github/skills/git-workflow/SKILL.md",
+      ".github/skills/iterative-retrieval/SKILL.md",
+      ".github/skills/reflect/SKILL.md",
+      ".github/skills/reviewer-protocol/SKILL.md",
+      ".github/skills/secret-handling/SKILL.md",
+      ".github/skills/session-recovery/SKILL.md",
+      ".github/skills/squad-help/SKILL.md",
+      ".github/skills/squad-version-check/SKILL.md",
+      ".github/skills/squad/SKILL.md",
+      ".squad/skill.md",
+      ".squad/templates/skill.md",
+      "cmd/waza/dev/testdata/high/SKILL.md",
+      "cmd/waza/dev/testdata/minimal/SKILL.md",
+      "cmd/waza/dev/testdata/no-frontmatter/SKILL.md",
+      "cmd/waza/dev/testdata/valid/SKILL.md",
+      "cmd/waza/testdata/run/eval-skill-search/.github/skills/test-skill-a/SKILL.md",
+      "…and 16 more"
+    ]
+  }
 }

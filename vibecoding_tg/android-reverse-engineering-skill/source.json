@@ -19,5 +19,15 @@
     "archived": false,
     "lastPush": "2026-12-15T14:34:38Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 4,
+    "kind": "collection",
+    "paths": [
+      "plugins/android-reverse-engineering/skills/ad-analysis/SKILL.md",
+      "plugins/android-reverse-engineering/skills/android-reverse-engineering/SKILL.md",
+      "plugins/android-reverse-engineering/skills/sdk-neutralizer/SKILL.md",
+      "plugins/android-reverse-engineering/skills/tracker-analysis/SKILL.md"
+    ]
+  }
 }

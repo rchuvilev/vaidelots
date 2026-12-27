@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-12-27T05:02:53Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 186,
+    "kind": "collection",
+    "paths": [
+      "advisor/skills/advisor/SKILL.md",
+      "agent-compatibility/skills/check-agent-compatibility/SKILL.md",
+      "cli-for-agent/skills/cli-for-agents/SKILL.md",
+      "continual-learning/skills/continual-learning/SKILL.md",
+      "create-plugin/skills/create-plugin-scaffold/SKILL.md",
+      "create-plugin/skills/review-plugin-submission/SKILL.md",
+      "cursor-sdk/skills/cursor-sdk/SKILL.md",
+      "cursor-team-kit/skills/check-compiler-errors/SKILL.md",
+      "cursor-team-kit/skills/control-cli/SKILL.md",
+      "cursor-team-kit/skills/control-ui/SKILL.md",
+      "cursor-team-kit/skills/deslop/SKILL.md",
+      "cursor-team-kit/skills/fix-ci/SKILL.md",
+      "cursor-team-kit/skills/fix-merge-conflicts/SKILL.md",
+      "cursor-team-kit/skills/get-pr-comments/SKILL.md",
+      "cursor-team-kit/skills/loop-on-ci/SKILL.md",
+      "cursor-team-kit/skills/make-pr-easy-to-review/SKILL.md",
+      "cursor-team-kit/skills/new-branch-and-pr/SKILL.md",
+      "cursor-team-kit/skills/pr-review-canvas/SKILL.md",
+      "cursor-team-kit/skills/review-and-ship/SKILL.md",
+      "cursor-team-kit/skills/run-smoke-tests/SKILL.md",
+      "cursor-team-kit/skills/thermo-nuclear-code-quality-review/SKILL.md",
+      "cursor-team-kit/skills/verify-this/SKILL.md",
+      "cursor-team-kit/skills/weekly-review/SKILL.md",
+      "cursor-team-kit/skills/what-did-i-get-done/SKILL.md",
+      "cursor-team-kit/skills/workflow-from-chats/SKILL.md",
+      "…and 161 more"
+    ]
+  }
 }

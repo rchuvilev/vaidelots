@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-12-17T13:46:03Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 28,
+    "kind": "collection",
+    "paths": [
+      "mcp-skills/legacy/hf-share-trace/SKILL.md",
+      "mcp-skills/legacy/hf-space-static/SKILL.md",
+      "mcp-skills/ptc/hf-share-trace/SKILL.md",
+      "mcp-skills/ptc/hf-space-static/SKILL.md",
+      "mcp-skills/review/legacy/hf-jobs/SKILL.md",
+      "mcp-skills/review/legacy/hf-sandbox/SKILL.md",
+      "mcp-skills/review/legacy/hf-space-artifact/SKILL.md",
+      "mcp-skills/review/ptc/hf-jobs/SKILL.md",
+      "mcp-skills/review/ptc/hf-sandbox/SKILL.md",
+      "mcp-skills/review/ptc/hf-space-artifact/SKILL.md",
+      "skills/hf-cli/SKILL.md",
+      "skills/hf-cloud-aws-context-discovery/SKILL.md",
+      "skills/hf-cloud-python-env-setup/SKILL.md",
+      "skills/hf-cloud-sagemaker-deployment-planner/SKILL.md",
+      "skills/hf-cloud-sagemaker-iam-preflight/SKILL.md",
+      "skills/hf-cloud-sagemaker-production-defaults/SKILL.md",
+      "skills/hf-cloud-serving-image-selection/SKILL.md",
+      "skills/hf-mem/SKILL.md",
+      "skills/huggingface-datasets/SKILL.md",
+      "skills/huggingface-gradio/SKILL.md",
+      "skills/huggingface-papers/SKILL.md",
+      "skills/huggingface-spaces/SKILL.md",
+      "skills/huggingface-trackio/SKILL.md",
+      "skills/huggingface-vision-trainer/SKILL.md",
+      "skills/huggingface-zerogpu/SKILL.md",
+      "…and 3 more"
+    ]
+  }
 }

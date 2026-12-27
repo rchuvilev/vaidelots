@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-12-20T21:23:22Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 83,
+    "kind": "collection",
+    "paths": [
+      "router/SKILL.md",
+      "skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md",
+      "skills/disciplines/audio-design/SKILL.md",
+      "skills/disciplines/camera-systems/SKILL.md",
+      "skills/disciplines/create-game-assets/SKILL.md",
+      "skills/disciplines/dialogue-systems/SKILL.md",
+      "skills/disciplines/game-ai/SKILL.md",
+      "skills/disciplines/game-feel/SKILL.md",
+      "skills/disciplines/game-ui-ux/SKILL.md",
+      "skills/disciplines/game-visuals/SKILL.md",
+      "skills/disciplines/input-systems/SKILL.md",
+      "skills/disciplines/level-design/SKILL.md",
+      "skills/disciplines/performance-optimization/SKILL.md",
+      "skills/disciplines/physics-tuning/SKILL.md",
+      "skills/disciplines/procedural-gen/SKILL.md",
+      "skills/disciplines/save-systems/SKILL.md",
+      "skills/disciplines/shader-programming/SKILL.md",
+      "skills/ebitengine/ebitengine-game/SKILL.md",
+      "skills/genres/card-game/SKILL.md",
+      "skills/genres/fps-shooter/SKILL.md",
+      "skills/genres/platformer/SKILL.md",
+      "skills/genres/puzzle/SKILL.md",
+      "skills/genres/roguelike/SKILL.md",
+      "skills/genres/rpg/SKILL.md",
+      "skills/genres/survival-crafting/SKILL.md",
+      "…and 58 more"
+    ]
+  }
 }

@@ -19,5 +19,16 @@
     "archived": false,
     "lastPush": "2026-02-21T05:10:15Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 5,
+    "kind": "collection",
+    "paths": [
+      ".claude/skills/continuous-learning/SKILL.md",
+      "SKILL.md",
+      "examples/nextjs-server-side-error-debugging/SKILL.md",
+      "examples/prisma-connection-pool-exhaustion/SKILL.md",
+      "examples/typescript-circular-dependency/SKILL.md"
+    ]
+  }
 }

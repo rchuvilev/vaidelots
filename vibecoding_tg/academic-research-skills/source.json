@@ -19,5 +19,16 @@
     "archived": false,
     "lastPush": "2026-12-26T12:09:42Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 5,
+    "kind": "collection",
+    "paths": [
+      "academic-paper-reviewer/SKILL.md",
+      "academic-paper/SKILL.md",
+      "academic-pipeline/SKILL.md",
+      "deep-research/SKILL.md",
+      "sr-screener/SKILL.md"
+    ]
+  }
 }

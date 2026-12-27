@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-12-27T07:29:04Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 62,
+    "kind": "collection",
+    "paths": [
+      ".agents/skills/add-oauth-provider/SKILL.md",
+      ".agents/skills/code-quality/SKILL.md",
+      ".agents/skills/compare-pages/SKILL.md",
+      ".agents/skills/dev-local/SKILL.md",
+      ".agents/skills/google-ads/SKILL.md",
+      ".agents/skills/google-analytics/SKILL.md",
+      ".agents/skills/google-search-console/SKILL.md",
+      ".agents/skills/portrait-clone/SKILL.md",
+      ".agents/skills/tools-registry-context/SKILL.md",
+      ".agents/skills/ugc-talking-head-video/SKILL.md",
+      ".agents/skills/vendor-listing/SKILL.md",
+      ".agents/skills/write-provider-skill/SKILL.md",
+      "docs/context/interface/skill.md",
+      "dsh/skills/treg/SKILL.md",
+      "examples/skills/job-hunt/SKILL.md",
+      "plugin/skills/treg/SKILL.md",
+      "plugins/antigravity/skills/treg/SKILL.md",
+      "plugins/clawhub/skills/treg/SKILL.md",
+      "plugins/copilot/skills/treg/SKILL.md",
+      "plugins/minimax/skills/treg/SKILL.md",
+      "plugins/openclaw-sdr/skills/lead-signals/SKILL.md",
+      "plugins/openclaw/skills/treg/SKILL.md",
+      "plugins/treg-claude/skills/treg/SKILL.md",
+      "plugins/treg/skills/treg/SKILL.md",
+      "plugins/workflows/ai-ugc-video/skills/ai-ugc-video/SKILL.md",
+      "…and 37 more"
+    ]
+  }
 }

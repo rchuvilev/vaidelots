@@ -19,5 +19,26 @@
     "archived": false,
     "lastPush": "2026-10-11T08:44:11Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 15,
+    "kind": "collection",
+    "paths": [
+      "skills/animated-chart/SKILL.md",
+      "skills/apple-launch-film/SKILL.md",
+      "skills/brand-intake/SKILL.md",
+      "skills/launch-video/SKILL.md",
+      "skills/loop-cover/SKILL.md",
+      "skills/milestone-reveal/SKILL.md",
+      "skills/model-showdown/SKILL.md",
+      "skills/motion-brief-writer/SKILL.md",
+      "skills/motion-effects/SKILL.md",
+      "skills/motion-prompt-writer/SKILL.md",
+      "skills/newsletter-promo/SKILL.md",
+      "skills/reel-export/SKILL.md",
+      "skills/reference-to-motion/SKILL.md",
+      "skills/title-sequence-3d/SKILL.md",
+      "skills/vox-explainer/SKILL.md"
+    ]
+  }
 }

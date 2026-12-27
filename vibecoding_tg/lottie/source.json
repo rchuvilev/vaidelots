@@ -19,5 +19,12 @@
     "archived": false,
     "lastPush": "2026-07-25T07:22:58Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 1,
+    "kind": "single",
+    "paths": [
+      "skills/text-to-lottie/SKILL.md"
+    ]
+  }
 }

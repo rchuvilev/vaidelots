@@ -19,5 +19,33 @@
     "archived": false,
     "lastPush": "2026-07-14T17:12:35Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 22,
+    "kind": "collection",
+    "paths": [
+      "skills/agent-browser/SKILL.md",
+      "skills/create-hook/SKILL.md",
+      "skills/frontend-design/SKILL.md",
+      "skills/frontend-responsive-ui/SKILL.md",
+      "skills/gemini-computer-use/SKILL.md",
+      "skills/gpt-5-6-prompt-builder/SKILL.md",
+      "skills/img-to-frontend/SKILL.md",
+      "skills/llm-council/SKILL.md",
+      "skills/markdown-url/SKILL.md",
+      "skills/openai-docs-skill/SKILL.md",
+      "skills/parallel-task-spark/SKILL.md",
+      "skills/parallel-task/SKILL.md",
+      "skills/parallel/SKILL.md",
+      "skills/plan-harder/SKILL.md",
+      "skills/planner/SKILL.md",
+      "skills/pluginstaller/SKILL.md",
+      "skills/read-github/SKILL.md",
+      "skills/role-creator/SKILL.md",
+      "skills/super-swarm-spark/SKILL.md",
+      "skills/swarm-planner/SKILL.md",
+      "skills/update-codex/SKILL.md",
+      "skills/vercel-react-best-practices/SKILL.md"
+    ]
+  }
 }

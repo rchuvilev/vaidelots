@@ -22,5 +22,37 @@
     "archived": false,
     "lastPush": "2026-12-25T18:39:54Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 62,
+    "kind": "collection",
+    "paths": [
+      "external_plugins/discord/skills/access/SKILL.md",
+      "external_plugins/discord/skills/configure/SKILL.md",
+      "external_plugins/imessage/skills/access/SKILL.md",
+      "external_plugins/imessage/skills/configure/SKILL.md",
+      "external_plugins/telegram/skills/access/SKILL.md",
+      "external_plugins/telegram/skills/configure/SKILL.md",
+      "plugins/champion-kit/skills/climb/SKILL.md",
+      "plugins/champion-kit/skills/faq/SKILL.md",
+      "plugins/champion-kit/skills/hackathon/SKILL.md",
+      "plugins/champion-kit/skills/maturity/SKILL.md",
+      "plugins/champion-kit/skills/office-hours/SKILL.md",
+      "plugins/champion-kit/skills/patterns/SKILL.md",
+      "plugins/champion-kit/skills/routines/SKILL.md",
+      "plugins/claude-code-setup/skills/claude-automation-recommender/SKILL.md",
+      "plugins/claude-for-manufacturing/skills/breakdown-diagnosis/SKILL.md",
+      "plugins/claude-for-manufacturing/skills/breakdown-to-next-report/SKILL.md",
+      "plugins/claude-for-manufacturing/skills/custom-connector/SKILL.md",
+      "plugins/claude-for-manufacturing/skills/customer-inquiry-intake/SKILL.md",
+      "plugins/claude-for-manufacturing/skills/daily-production-report/SKILL.md",
+      "plugins/claude-for-manufacturing/skills/data-consolidate/SKILL.md",
+      "plugins/claude-for-manufacturing/skills/design-space-explore/SKILL.md",
+      "plugins/claude-for-manufacturing/skills/inspection-to-capa/SKILL.md",
+      "plugins/claude-for-manufacturing/skills/morning-plant-pulse/SKILL.md",
+      "plugins/claude-for-manufacturing/skills/ncr-writeup/SKILL.md",
+      "plugins/claude-for-manufacturing/skills/onboarding/SKILL.md",
+      "…and 37 more"
+    ]
+  }
 }

@@ -19,5 +19,12 @@
     "archived": false,
     "lastPush": "2026-05-15T13:33:31Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 1,
+    "kind": "single",
+    "paths": [
+      "complexity-optimizer/SKILL.md"
+    ]
+  }
 }

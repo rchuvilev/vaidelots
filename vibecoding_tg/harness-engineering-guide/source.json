@@ -19,5 +19,12 @@
     "archived": false,
     "lastPush": "2026-12-23T12:48:52Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 1,
+    "kind": "single",
+    "paths": [
+      "skills/abuse-hunter/SKILL.md"
+    ]
+  }
 }

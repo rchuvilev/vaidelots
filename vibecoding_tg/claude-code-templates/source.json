@@ -22,5 +22,37 @@
     "archived": false,
     "lastPush": "2026-12-27T05:05:14Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 935,
+    "kind": "collection",
+    "paths": [
+      ".claude-plugin/skills/owasp-security/SKILL.md",
+      "cli-tool/components/skills/ai-maestro/agent-management/SKILL.md",
+      "cli-tool/components/skills/ai-maestro/agent-messaging/SKILL.md",
+      "cli-tool/components/skills/ai-maestro/docs-search/SKILL.md",
+      "cli-tool/components/skills/ai-maestro/graph-query/SKILL.md",
+      "cli-tool/components/skills/ai-maestro/memory-search/SKILL.md",
+      "cli-tool/components/skills/ai-maestro/planning/SKILL.md",
+      "cli-tool/components/skills/ai-research/agent-evaluation/SKILL.md",
+      "cli-tool/components/skills/ai-research/agent-manager-skill/SKILL.md",
+      "cli-tool/components/skills/ai-research/agent-memory-mcp/SKILL.md",
+      "cli-tool/components/skills/ai-research/agent-memory-systems/SKILL.md",
+      "cli-tool/components/skills/ai-research/agent-tool-builder/SKILL.md",
+      "cli-tool/components/skills/ai-research/agents-autogpt/SKILL.md",
+      "cli-tool/components/skills/ai-research/agents-crewai/SKILL.md",
+      "cli-tool/components/skills/ai-research/agents-langchain/SKILL.md",
+      "cli-tool/components/skills/ai-research/agents-llamaindex/SKILL.md",
+      "cli-tool/components/skills/ai-research/ai-agents-architect/SKILL.md",
+      "cli-tool/components/skills/ai-research/ai-release-hunter/SKILL.md",
+      "cli-tool/components/skills/ai-research/autonomous-agent-patterns/SKILL.md",
+      "cli-tool/components/skills/ai-research/autonomous-agents/SKILL.md",
+      "cli-tool/components/skills/ai-research/behavioral-modes/SKILL.md",
+      "cli-tool/components/skills/ai-research/claude-code-guide/SKILL.md",
+      "cli-tool/components/skills/ai-research/computer-use-agents/SKILL.md",
+      "cli-tool/components/skills/ai-research/context-window-management/SKILL.md",
+      "cli-tool/components/skills/ai-research/context7-auto-research/SKILL.md",
+      "…and 910 more"
+    ]
+  }
 }

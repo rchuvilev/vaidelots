@@ -19,5 +19,19 @@
     "archived": false,
     "lastPush": "2026-12-23T21:24:18Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 8,
+    "kind": "collection",
+    "paths": [
+      ".agents/skills/cline-sdk/SKILL.md",
+      ".agents/skills/create-pull-request/SKILL.md",
+      ".agents/skills/opentui/SKILL.md",
+      ".cline/skills/desktop-whats-new/SKILL.md",
+      ".cline/skills/publish-cli/SKILL.md",
+      ".cline/skills/publish-desktop/SKILL.md",
+      ".cline/skills/publish-extension/SKILL.md",
+      ".cline/skills/tuistory/SKILL.md"
+    ]
+  }
 }

@@ -19,5 +19,12 @@
     "archived": false,
     "lastPush": "2026-12-17T14:49:57Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 1,
+    "kind": "single",
+    "paths": [
+      "skills/beautify-github-readme/SKILL.md"
+    ]
+  }
 }

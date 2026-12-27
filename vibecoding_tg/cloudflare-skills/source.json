@@ -19,5 +19,36 @@
     "archived": false,
     "lastPush": "2026-12-17T18:34:58Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 25,
+    "kind": "collection",
+    "paths": [
+      "skills/agents-sdk/SKILL.md",
+      "skills/artifacts/SKILL.md",
+      "skills/basin/SKILL.md",
+      "skills/cf-cli/SKILL.md",
+      "skills/cloudflare-app-bootstrap/SKILL.md",
+      "skills/cloudflare-email-service/SKILL.md",
+      "skills/cloudflare-one-migrations/SKILL.md",
+      "skills/cloudflare-one/SKILL.md",
+      "skills/cloudflare/SKILL.md",
+      "skills/durable-objects/SKILL.md",
+      "skills/flagship/SKILL.md",
+      "skills/frameworks-on-cloudflare/SKILL.md",
+      "skills/gateway-workers/SKILL.md",
+      "skills/k2/SKILL.md",
+      "skills/nextjs-on-cloudflare/SKILL.md",
+      "skills/programmable-flow-protection/SKILL.md",
+      "skills/sandbox-migrate-to-next/SKILL.md",
+      "skills/sandbox-next/SKILL.md",
+      "skills/sandbox-stable/SKILL.md",
+      "skills/turnstile-spin/SKILL.md",
+      "skills/web-perf/SKILL.md",
+      "skills/workers-best-practices/SKILL.md",
+      "skills/workers-development/SKILL.md",
+      "skills/workers-profiling/SKILL.md",
+      "skills/wrangler/SKILL.md"
+    ]
+  }
 }

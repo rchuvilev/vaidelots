@@ -19,5 +19,19 @@
     "archived": false,
     "lastPush": "2026-12-10T12:06:33Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 8,
+    "kind": "collection",
+    "paths": [
+      "skills/apify-actor-development/SKILL.md",
+      "skills/apify-actor-runtime/SKILL.md",
+      "skills/apify-actorization/SKILL.md",
+      "skills/apify-api-to-server-actor/SKILL.md",
+      "skills/apify-fix-git-connection/SKILL.md",
+      "skills/apify-generate-output-schema/SKILL.md",
+      "skills/apify-integration-development/SKILL.md",
+      "skills/apify-ultimate-scraper/SKILL.md"
+    ]
+  }
 }

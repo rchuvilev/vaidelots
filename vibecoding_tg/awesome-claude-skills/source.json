@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-09-18T07:16:11Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 864,
+    "kind": "collection",
+    "paths": [
+      "artifacts-builder/SKILL.md",
+      "brand-guidelines/SKILL.md",
+      "canvas-design/SKILL.md",
+      "changelog-generator/SKILL.md",
+      "competitive-ads-extractor/SKILL.md",
+      "composio-skills/-21risk-automation/SKILL.md",
+      "composio-skills/-2chat-automation/SKILL.md",
+      "composio-skills/ably-automation/SKILL.md",
+      "composio-skills/abstract-automation/SKILL.md",
+      "composio-skills/abuselpdb-automation/SKILL.md",
+      "composio-skills/abyssale-automation/SKILL.md",
+      "composio-skills/accelo-automation/SKILL.md",
+      "composio-skills/accredible-certificates-automation/SKILL.md",
+      "composio-skills/acculynx-automation/SKILL.md",
+      "composio-skills/active-campaign-automation/SKILL.md",
+      "composio-skills/addresszen-automation/SKILL.md",
+      "composio-skills/adobe-automation/SKILL.md",
+      "composio-skills/adrapid-automation/SKILL.md",
+      "composio-skills/adyntel-automation/SKILL.md",
+      "composio-skills/aero-workflow-automation/SKILL.md",
+      "composio-skills/aeroleads-automation/SKILL.md",
+      "composio-skills/affinda-automation/SKILL.md",
+      "composio-skills/affinity-automation/SKILL.md",
+      "composio-skills/agencyzoom-automation/SKILL.md",
+      "composio-skills/agent-mail-automation/SKILL.md",
+      "…and 839 more"
+    ]
+  }
 }

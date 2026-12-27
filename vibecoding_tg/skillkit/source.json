@@ -19,5 +19,28 @@
     "archived": false,
     "lastPush": "2026-06-02T09:43:09Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 17,
+    "kind": "collection",
+    "paths": [
+      "packages/core/src/eval/__tests__/fixtures/bad-skill/SKILL.md",
+      "packages/core/src/eval/__tests__/fixtures/eval-injection-skill/SKILL.md",
+      "packages/core/src/eval/__tests__/fixtures/good-skill/SKILL.md",
+      "packages/core/src/methodology/packs/collaboration/handoff-protocols/SKILL.md",
+      "packages/core/src/methodology/packs/collaboration/parallel-investigation/SKILL.md",
+      "packages/core/src/methodology/packs/collaboration/structured-review/SKILL.md",
+      "packages/core/src/methodology/packs/debugging/hypothesis-testing/SKILL.md",
+      "packages/core/src/methodology/packs/debugging/root-cause-analysis/SKILL.md",
+      "packages/core/src/methodology/packs/debugging/trace-and-isolate/SKILL.md",
+      "packages/core/src/methodology/packs/meta/skill-authoring/SKILL.md",
+      "packages/core/src/methodology/packs/planning/design-first/SKILL.md",
+      "packages/core/src/methodology/packs/planning/task-decomposition/SKILL.md",
+      "packages/core/src/methodology/packs/planning/verification-gates/SKILL.md",
+      "packages/core/src/methodology/packs/testing/anti-patterns/SKILL.md",
+      "packages/core/src/methodology/packs/testing/red-green-refactor/SKILL.md",
+      "packages/core/src/methodology/packs/testing/test-patterns/SKILL.md",
+      "skills/find-skills/SKILL.md"
+    ]
+  }
 }

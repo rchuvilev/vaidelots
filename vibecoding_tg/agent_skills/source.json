@@ -19,5 +19,12 @@
     "archived": false,
     "lastPush": "2026-11-30T15:10:47Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 1,
+    "kind": "single",
+    "paths": [
+      "socratic-tutor/SKILL.md"
+    ]
+  }
 }

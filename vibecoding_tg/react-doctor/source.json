@@ -19,5 +19,28 @@
     "archived": false,
     "lastPush": "2026-12-21T16:28:39Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 17,
+    "kind": "collection",
+    "paths": [
+      ".agents/skills/benchmark-fp-fn-audit/SKILL.md",
+      ".agents/skills/deslop/SKILL.md",
+      ".agents/skills/find-similar-functions/SKILL.md",
+      ".agents/skills/fuzz/SKILL.md",
+      ".agents/skills/product-thinking/SKILL.md",
+      ".agents/skills/rde-eval/SKILL.md",
+      ".agents/skills/react-doctor/SKILL.md",
+      ".agents/skills/rule-research/SKILL.md",
+      ".agents/skills/rule-validate/SKILL.md",
+      ".agents/skills/rule-writing/SKILL.md",
+      ".agents/skills/run-parity/SKILL.md",
+      ".agents/skills/ship/SKILL.md",
+      ".agents/skills/writing-guidelines/SKILL.md",
+      "skills/improve-react/SKILL.md",
+      "skills/improve-threejs/SKILL.md",
+      "skills/performance/SKILL.md",
+      "skills/react-doctor/SKILL.md"
+    ]
+  }
 }

@@ -19,5 +19,15 @@
     "archived": false,
     "lastPush": "2026-12-19T08:41:49Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 4,
+    "kind": "collection",
+    "paths": [
+      "builtin/skills/filesystem/SKILL.md",
+      "builtin/skills/skill-creator/SKILL.md",
+      "builtin/skills/uv-pip-install/SKILL.md",
+      "builtin/skills/web-search/SKILL.md"
+    ]
+  }
 }

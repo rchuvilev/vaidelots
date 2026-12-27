@@ -19,5 +19,13 @@
     "archived": false,
     "lastPush": "2026-11-01T23:24:10Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 2,
+    "kind": "collection",
+    "paths": [
+      "skills/figma-designer/SKILL.md",
+      "skills/landing-page-design/SKILL.md"
+    ]
+  }
 }

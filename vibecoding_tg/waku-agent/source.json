@@ -19,5 +19,30 @@
     "archived": false,
     "lastPush": "2026-12-18T23:48:46Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 19,
+    "kind": "collection",
+    "paths": [
+      ".claude/skills/excalidraw/SKILL.md",
+      ".claude/skills/new-tool/SKILL.md",
+      ".claude/skills/pr-worktree/SKILL.md",
+      ".claude/skills/release/SKILL.md",
+      ".claude/skills/review-pr/SKILL.md",
+      ".claude/skills/seed-issues/SKILL.md",
+      ".claude/skills/waku-ship/SKILL.md",
+      "lab/pi-agent/pokedex/skills/pokedex/SKILL.md",
+      "skills/community/da-anomaly-analysis/SKILL.md",
+      "skills/community/debrief/SKILL.md",
+      "skills/community/interview-prep/SKILL.md",
+      "skills/community/knowledge-drill/SKILL.md",
+      "skills/community/meeting-prep/SKILL.md",
+      "skills/community/study-planner/SKILL.md",
+      "skills/pr-desk/SKILL.md",
+      "skills/research-report/SKILL.md",
+      "skills/schedule-meeting/SKILL.md",
+      "skills/waku-memory/SKILL.md",
+      "skills/weekly-brief/SKILL.md"
+    ]
+  }
 }

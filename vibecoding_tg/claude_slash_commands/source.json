@@ -19,5 +19,22 @@
     "archived": false,
     "lastPush": "2026-03-31T13:51:40Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 11,
+    "kind": "collection",
+    "paths": [
+      "auditcodex/SKILL.md",
+      "auditcodexdirect/SKILL.md",
+      "audithandoffdoc/SKILL.md",
+      "checkpoint/SKILL.md",
+      "pair/SKILL.md",
+      "push/SKILL.md",
+      "ralphinit/SKILL.md",
+      "ralphonce/SKILL.md",
+      "researchquestions/SKILL.md",
+      "sanitycheck/SKILL.md",
+      "selfaudit/SKILL.md"
+    ]
+  }
 }

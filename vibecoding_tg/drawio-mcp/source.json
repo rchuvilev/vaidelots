@@ -19,5 +19,17 @@
     "archived": false,
     "lastPush": "2026-12-26T12:26:16Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 6,
+    "kind": "collection",
+    "paths": [
+      "plugins/antigravity/skills/drawio/SKILL.md",
+      "plugins/claude-code/skills/drawio/SKILL.md",
+      "plugins/codex/drawio/skills/drawio/SKILL.md",
+      "plugins/copilot/skills/drawio/SKILL.md",
+      "plugins/cursor/skills/drawio/SKILL.md",
+      "plugins/grok-build/skills/drawio/SKILL.md"
+    ]
+  }
 }

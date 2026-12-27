@@ -19,5 +19,30 @@
     "archived": false,
     "lastPush": "2026-12-18T18:13:23Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 19,
+    "kind": "collection",
+    "paths": [
+      "skills/add-webmcp/SKILL.md",
+      "skills/agent-experience/SKILL.md",
+      "skills/autobrowse/SKILL.md",
+      "skills/browser-to-api/SKILL.md",
+      "skills/browser-trace/SKILL.md",
+      "skills/browser-use-to-stagehand/SKILL.md",
+      "skills/browser/SKILL.md",
+      "skills/company-research/SKILL.md",
+      "skills/competitor-analysis/SKILL.md",
+      "skills/cookie-sync/SKILL.md",
+      "skills/event-prospecting/SKILL.md",
+      "skills/fetch/SKILL.md",
+      "skills/functions/SKILL.md",
+      "skills/optimize-agent-prompt/SKILL.md",
+      "skills/safe-browser/SKILL.md",
+      "skills/search/SKILL.md",
+      "skills/ui-test/SKILL.md",
+      "skills/verified-eval/SKILL.md",
+      "skills/webmcp-gen/SKILL.md"
+    ]
+  }
 }

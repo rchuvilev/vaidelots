@@ -19,5 +19,12 @@
     "archived": false,
     "lastPush": "2026-11-11T11:56:16Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 1,
+    "kind": "single",
+    "paths": [
+      "skills/hallmark/SKILL.md"
+    ]
+  }
 }

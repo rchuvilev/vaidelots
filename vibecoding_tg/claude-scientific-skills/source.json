@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-12-21T09:16:34Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 177,
+    "kind": "collection",
+    "paths": [
+      "skills/13c-metabolic-flux/SKILL.md",
+      "skills/adaptyv/SKILL.md",
+      "skills/aeon/SKILL.md",
+      "skills/alphagenome/SKILL.md",
+      "skills/analytical-method-validation/SKILL.md",
+      "skills/anndata/SKILL.md",
+      "skills/arbor/SKILL.md",
+      "skills/arboreto/SKILL.md",
+      "skills/astropy/SKILL.md",
+      "skills/autoskill/SKILL.md",
+      "skills/benchling-integration/SKILL.md",
+      "skills/bgpt-paper-search/SKILL.md",
+      "skills/bids/SKILL.md",
+      "skills/biopython/SKILL.md",
+      "skills/bioservices/SKILL.md",
+      "skills/bulk-rnaseq/SKILL.md",
+      "skills/cantera/SKILL.md",
+      "skills/cellprofiler/SKILL.md",
+      "skills/cellxgene-census/SKILL.md",
+      "skills/cirq/SKILL.md",
+      "skills/citation-management/SKILL.md",
+      "skills/clinical-decision-support/SKILL.md",
+      "skills/clinical-reports/SKILL.md",
+      "skills/cobrapy/SKILL.md",
+      "skills/consciousness-council/SKILL.md",
+      "…and 152 more"
+    ]
+  }
 }

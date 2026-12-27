@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-12-21T09:29:42Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 310,
+    "kind": "collection",
+    "paths": [
+      "agent-skills/3d/3d-cloth-material/SKILL.md",
+      "agent-skills/3d/3d-construction-sequence/SKILL.md",
+      "agent-skills/3d/3d-falling-leaves/SKILL.md",
+      "agent-skills/3d/3d-feature-objects/SKILL.md",
+      "agent-skills/3d/3d-floorplan-intro/SKILL.md",
+      "agent-skills/3d/3d-four-seasons/SKILL.md",
+      "agent-skills/3d/3d-harbour-water/SKILL.md",
+      "agent-skills/3d/3d-high-poly-models/SKILL.md",
+      "agent-skills/3d/3d-high-resolution-textures/SKILL.md",
+      "agent-skills/3d/3d-kasumidera-ultra-realism/SKILL.md",
+      "agent-skills/3d/3d-metal-material/SKILL.md",
+      "agent-skills/3d/3d-modular-buildings/SKILL.md",
+      "agent-skills/3d/3d-orbit-inspect-demo/SKILL.md",
+      "agent-skills/3d/3d-paper-material/SKILL.md",
+      "agent-skills/3d/3d-retina-resolution/SKILL.md",
+      "agent-skills/3d/3d-sky-background/SKILL.md",
+      "agent-skills/3d/3d-sky-rays/SKILL.md",
+      "agent-skills/3d/3d-survey-scan/SKILL.md",
+      "agent-skills/3d/3d-ultra-realistic-water/SKILL.md",
+      "agent-skills/3d/3d-underwater-god-rays/SKILL.md",
+      "agent-skills/3d/3d-virtual-tour/SKILL.md",
+      "agent-skills/3d/3d-wood-lighting-scorecard/SKILL.md",
+      "agent-skills/3d/3d-wood-material/SKILL.md",
+      "agent-skills/3d/animate-a-station-sign/SKILL.md",
+      "agent-skills/3d/animate-ashwyrm-moves/SKILL.md",
+      "…and 285 more"
+    ]
+  }
 }

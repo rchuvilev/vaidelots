@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-12-24T05:35:55Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 30,
+    "kind": "collection",
+    "paths": [
+      "SKILL.md",
+      "examples/book-sft-pipeline/SKILL.md",
+      "examples/digital-brain-skill/SKILL.md",
+      "examples/interleaved-thinking/SKILL.md",
+      "examples/interleaved-thinking/generated_skills/comprehensive-research-agent/SKILL.md",
+      "skills/advanced-evaluation/SKILL.md",
+      "skills/bdi-mental-states/SKILL.md",
+      "skills/compaction-control-profiling/SKILL.md",
+      "skills/context-compression/SKILL.md",
+      "skills/context-degradation/SKILL.md",
+      "skills/context-fundamentals/SKILL.md",
+      "skills/context-optimization/SKILL.md",
+      "skills/evaluation/SKILL.md",
+      "skills/evidence-reconciliation/SKILL.md",
+      "skills/filesystem-context/SKILL.md",
+      "skills/harness-engineering/SKILL.md",
+      "skills/hosted-agents/SKILL.md",
+      "skills/instruction-surface-security/SKILL.md",
+      "skills/latent-briefing/SKILL.md",
+      "skills/long-horizon-prompting/SKILL.md",
+      "skills/memory-systems/SKILL.md",
+      "skills/mid-run-steering/SKILL.md",
+      "skills/multi-agent-patterns/SKILL.md",
+      "skills/project-development/SKILL.md",
+      "skills/retrieval-diagnostics/SKILL.md",
+      "…and 5 more"
+    ]
+  }
 }

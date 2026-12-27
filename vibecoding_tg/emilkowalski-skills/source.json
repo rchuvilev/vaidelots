@@ -19,5 +19,28 @@
     "archived": false,
     "lastPush": "2026-12-26T23:32:31Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 17,
+    "kind": "collection",
+    "paths": [
+      "skills/animate-expo/SKILL.md",
+      "skills/animation-vocabulary/SKILL.md",
+      "skills/apple-design/SKILL.md",
+      "skills/ask-emil/SKILL.md",
+      "skills/ask-sonner/SKILL.md",
+      "skills/break-ui/SKILL.md",
+      "skills/choreograph/SKILL.md",
+      "skills/emil-design-eng/SKILL.md",
+      "skills/fix-layout-shift/SKILL.md",
+      "skills/gestures/SKILL.md",
+      "skills/improve-animations/SKILL.md",
+      "skills/learn-taste/SKILL.md",
+      "skills/mobile-native/SKILL.md",
+      "skills/pick-ui-library/SKILL.md",
+      "skills/prototype/SKILL.md",
+      "skills/ui-research/SKILL.md",
+      "skills/write-swift/SKILL.md"
+    ]
+  }
 }

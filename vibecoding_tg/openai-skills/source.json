@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-10-28T17:31:41Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 44,
+    "kind": "collection",
+    "paths": [
+      "skills/.curated/aspnet-core/SKILL.md",
+      "skills/.curated/chatgpt-apps/SKILL.md",
+      "skills/.curated/cli-creator/SKILL.md",
+      "skills/.curated/cloudflare-deploy/SKILL.md",
+      "skills/.curated/define-goal/SKILL.md",
+      "skills/.curated/figma-code-connect-components/SKILL.md",
+      "skills/.curated/figma-create-design-system-rules/SKILL.md",
+      "skills/.curated/figma-create-new-file/SKILL.md",
+      "skills/.curated/figma-generate-design/SKILL.md",
+      "skills/.curated/figma-generate-library/SKILL.md",
+      "skills/.curated/figma-implement-design/SKILL.md",
+      "skills/.curated/figma-use/SKILL.md",
+      "skills/.curated/figma/SKILL.md",
+      "skills/.curated/gh-address-comments/SKILL.md",
+      "skills/.curated/gh-fix-ci/SKILL.md",
+      "skills/.curated/hatch-pet/SKILL.md",
+      "skills/.curated/jupyter-notebook/SKILL.md",
+      "skills/.curated/linear/SKILL.md",
+      "skills/.curated/migrate-to-codex/SKILL.md",
+      "skills/.curated/netlify-deploy/SKILL.md",
+      "skills/.curated/notion-knowledge-capture/SKILL.md",
+      "skills/.curated/notion-meeting-intelligence/SKILL.md",
+      "skills/.curated/notion-research-documentation/SKILL.md",
+      "skills/.curated/notion-spec-to-implementation/SKILL.md",
+      "skills/.curated/openai-docs/SKILL.md",
+      "…and 19 more"
+    ]
+  }
 }

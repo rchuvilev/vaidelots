@@ -19,5 +19,17 @@
     "archived": false,
     "lastPush": "2026-05-11T07:21:45Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 6,
+    "kind": "collection",
+    "paths": [
+      "skills/book-study/SKILL.md",
+      "skills/code-review-expert/SKILL.md",
+      "skills/sigma/SKILL.md",
+      "skills/skill-forge/SKILL.md",
+      "skills/skill-review/SKILL.md",
+      "skills/wiki-ingest/SKILL.md"
+    ]
+  }
 }

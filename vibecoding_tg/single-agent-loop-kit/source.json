@@ -19,5 +19,13 @@
     "archived": false,
     "lastPush": "2026-10-21T13:14:57Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 2,
+    "kind": "collection",
+    "paths": [
+      "examples/support-desk/single_loop/skills/returns/SKILL.md",
+      "skill/SKILL.md"
+    ]
+  }
 }

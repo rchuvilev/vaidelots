@@ -20,5 +20,20 @@
     "archived": false,
     "lastPush": "2026-09-25T03:50:54Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 9,
+    "kind": "collection",
+    "paths": [
+      "skills/gha/SKILL.md",
+      "skills/half-clone/SKILL.md",
+      "skills/handoff/SKILL.md",
+      "skills/hn-summarize/SKILL.md",
+      "skills/private-github-search/SKILL.md",
+      "skills/quarter-clone/SKILL.md",
+      "skills/reddit-fetch/SKILL.md",
+      "skills/review-claudemd/SKILL.md",
+      "skills/version-check/SKILL.md"
+    ]
+  }
 }

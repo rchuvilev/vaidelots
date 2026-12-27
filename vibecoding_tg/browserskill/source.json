@@ -19,5 +19,13 @@
     "archived": false,
     "lastPush": "2026-12-24T12:39:32Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 2,
+    "kind": "collection",
+    "paths": [
+      "crates/bsk-cli/skill/SKILL.md",
+      "evals/browser/skills/browserskill-release-test/SKILL.md"
+    ]
+  }
 }

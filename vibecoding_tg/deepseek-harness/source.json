@@ -21,5 +21,37 @@
     "archived": false,
     "lastPush": "2026-12-26T16:13:33Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 39,
+    "kind": "collection",
+    "paths": [
+      ".agents/skills/agent-experience/SKILL.md",
+      ".agents/skills/cordis-styling-nitpicking/SKILL.md",
+      ".agents/skills/dsh-archive-agent-notes/SKILL.md",
+      ".agents/skills/dsh-ci-test-reliability/SKILL.md",
+      ".agents/skills/dsh-client-ui-ux/SKILL.md",
+      ".agents/skills/dsh-code-review/SKILL.md",
+      ".agents/skills/dsh-create-upgrade-guide/SKILL.md",
+      ".agents/skills/dsh-cua-macos-signing/SKILL.md",
+      ".agents/skills/dsh-doc-writing/SKILL.md",
+      ".agents/skills/dsh-error-handling/SKILL.md",
+      ".agents/skills/dsh-find-simplifications/SKILL.md",
+      ".agents/skills/dsh-merging-stacked-prs/SKILL.md",
+      ".agents/skills/dsh-official-plugin-artwork/SKILL.md",
+      ".agents/skills/dsh-pr-description/SKILL.md",
+      ".agents/skills/dsh-pre-push-checks/SKILL.md",
+      ".agents/skills/dsh-prose-standard/SKILL.md",
+      ".agents/skills/dsh-public-content-check/SKILL.md",
+      ".agents/skills/dsh-responsive-ui/SKILL.md",
+      ".agents/skills/dsh-session-projection/SKILL.md",
+      ".agents/skills/dsh-speed-up-perf/SKILL.md",
+      ".agents/skills/dsh-translate-docs/SKILL.md",
+      ".agents/skills/dsh-trim-cot-leakage/SKILL.md",
+      ".agents/skills/record-browser-gif/SKILL.md",
+      "packages/connector/dingtalk/skills/dingtalk/SKILL.md",
+      "packages/connector/feishu/skills/feishu/SKILL.md",
+      "…and 14 more"
+    ]
+  }
 }

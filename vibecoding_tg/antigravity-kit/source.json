@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-10-18T11:52:56Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 58,
+    "kind": "collection",
+    "paths": [
+      ".agents/skills/api-patterns/SKILL.md",
+      ".agents/skills/app-builder/SKILL.md",
+      ".agents/skills/app-builder/templates/SKILL.md",
+      ".agents/skills/architecture/SKILL.md",
+      ".agents/skills/bash-linux/SKILL.md",
+      ".agents/skills/batch-operations/SKILL.md",
+      ".agents/skills/behavioral-modes/SKILL.md",
+      ".agents/skills/brainstorming/SKILL.md",
+      ".agents/skills/clean-code/SKILL.md",
+      ".agents/skills/code-review-checklist/SKILL.md",
+      ".agents/skills/code-review-graph/SKILL.md",
+      ".agents/skills/context-compression/SKILL.md",
+      ".agents/skills/coordinator-mode/SKILL.md",
+      ".agents/skills/database-design/SKILL.md",
+      ".agents/skills/deployment-procedures/SKILL.md",
+      ".agents/skills/design-spec/SKILL.md",
+      ".agents/skills/documentation-templates/SKILL.md",
+      ".agents/skills/frontend-architecture/SKILL.md",
+      ".agents/skills/frontend-design/SKILL.md",
+      ".agents/skills/game-development/2d-games/SKILL.md",
+      ".agents/skills/game-development/3d-games/SKILL.md",
+      ".agents/skills/game-development/SKILL.md",
+      ".agents/skills/game-development/game-art/SKILL.md",
+      ".agents/skills/game-development/game-audio/SKILL.md",
+      ".agents/skills/game-development/game-design/SKILL.md",
+      "…and 33 more"
+    ]
+  }
 }

@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-12-20T03:20:13Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 89,
+    "kind": "collection",
+    "paths": [
+      "CTF-Sandbox-Orchestrator/competition-ad-certificate-abuse/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-agent-cloud/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-android-hooking/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-browser-persistence/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-bundle-sourcemap-recovery/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-cloud-metadata-path/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-container-runtime/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-crypto-mobile/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-custom-protocol-replay/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-dpapi-credential-chain/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-file-parser-chain/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-firmware-layout/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-forensic-timeline/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-graphql-rpc-drift/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-identity-windows/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-ios-runtime/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-jwt-claim-confusion/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-k8s-control-plane/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-kerberos-delegation/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-kernel-container-escape/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-linux-credential-pivot/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-lsass-ticket-material/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-mailbox-abuse/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-malware-config/SKILL.md",
+      "CTF-Sandbox-Orchestrator/competition-oauth-oidc-chain/SKILL.md",
+      "…and 64 more"
+    ]
+  }
 }

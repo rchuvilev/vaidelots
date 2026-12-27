@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-11-08T23:10:04Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 72,
+    "kind": "collection",
+    "paths": [
+      "pm-ai-shipping/skills/code-review/SKILL.md",
+      "pm-ai-shipping/skills/intended-vs-implemented/SKILL.md",
+      "pm-ai-shipping/skills/shipping-artifacts/SKILL.md",
+      "pm-data-analytics/skills/ab-test-analysis/SKILL.md",
+      "pm-data-analytics/skills/cohort-analysis/SKILL.md",
+      "pm-data-analytics/skills/sql-queries/SKILL.md",
+      "pm-execution/skills/brainstorm-okrs/SKILL.md",
+      "pm-execution/skills/create-prd/SKILL.md",
+      "pm-execution/skills/dummy-dataset/SKILL.md",
+      "pm-execution/skills/job-stories/SKILL.md",
+      "pm-execution/skills/live-polls/SKILL.md",
+      "pm-execution/skills/live-qa/SKILL.md",
+      "pm-execution/skills/outcome-roadmap/SKILL.md",
+      "pm-execution/skills/pre-mortem/SKILL.md",
+      "pm-execution/skills/prioritization-frameworks/SKILL.md",
+      "pm-execution/skills/release-notes/SKILL.md",
+      "pm-execution/skills/retro/SKILL.md",
+      "pm-execution/skills/sprint-plan/SKILL.md",
+      "pm-execution/skills/stakeholder-map/SKILL.md",
+      "pm-execution/skills/strategy-red-team/SKILL.md",
+      "pm-execution/skills/summarize-meeting/SKILL.md",
+      "pm-execution/skills/test-scenarios/SKILL.md",
+      "pm-execution/skills/user-stories/SKILL.md",
+      "pm-execution/skills/wwas/SKILL.md",
+      "pm-go-to-market/skills/beachhead-segment/SKILL.md",
+      "…and 47 more"
+    ]
+  }
 }

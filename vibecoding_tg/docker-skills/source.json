@@ -19,5 +19,22 @@
     "archived": false,
     "lastPush": "2026-12-25T10:43:20Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 11,
+    "kind": "collection",
+    "paths": [
+      "skills/docker-agent-config/SKILL.md",
+      "skills/docker-agent-deploy/SKILL.md",
+      "skills/docker-agent-run/SKILL.md",
+      "skills/docker-build-strategies/SKILL.md",
+      "skills/docker-compose-patterns/SKILL.md",
+      "skills/docker-destructive-guardrails/SKILL.md",
+      "skills/docker-docs/SKILL.md",
+      "skills/docker-project-foundations/SKILL.md",
+      "skills/docker-sandboxes-kits/SKILL.md",
+      "skills/docker-sandboxes-lifecycle/SKILL.md",
+      "skills/docker-sandboxes-network-credentials/SKILL.md"
+    ]
+  }
 }

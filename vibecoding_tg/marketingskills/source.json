@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-12-25T20:59:32Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 53,
+    "kind": "collection",
+    "paths": [
+      "skills/ab-testing/SKILL.md",
+      "skills/ad-creative/SKILL.md",
+      "skills/ads/SKILL.md",
+      "skills/ai-seo/SKILL.md",
+      "skills/analytics/SKILL.md",
+      "skills/aso/SKILL.md",
+      "skills/attribution/SKILL.md",
+      "skills/churn-prevention/SKILL.md",
+      "skills/co-marketing/SKILL.md",
+      "skills/cold-email/SKILL.md",
+      "skills/community-marketing/SKILL.md",
+      "skills/competitor-profiling/SKILL.md",
+      "skills/competitors/SKILL.md",
+      "skills/content-strategy/SKILL.md",
+      "skills/conversion-tracking/SKILL.md",
+      "skills/copy-editing/SKILL.md",
+      "skills/copywriting/SKILL.md",
+      "skills/cro/SKILL.md",
+      "skills/customer-research/SKILL.md",
+      "skills/directory-submissions/SKILL.md",
+      "skills/emails/SKILL.md",
+      "skills/events/SKILL.md",
+      "skills/free-tools/SKILL.md",
+      "skills/image/SKILL.md",
+      "skills/influencer-marketing/SKILL.md",
+      "…and 28 more"
+    ]
+  }
 }

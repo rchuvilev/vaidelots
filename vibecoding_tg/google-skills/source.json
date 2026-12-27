@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-12-27T06:04:30Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 251,
+    "kind": "collection",
+    "paths": [
+      "plugins/cloud/google-cloud-developer/skills/finding-google-skills/SKILL.md",
+      "plugins/cloud/google-cloud-developer/skills/gcloud/SKILL.md",
+      "plugins/cloud/google-cloud-developer/skills/google-cloud-recipe-auth/SKILL.md",
+      "plugins/cloud/google-cloud-developer/skills/google-cloud-recipe-onboarding/SKILL.md",
+      "plugins/cloud/google-cloud-developer/skills/retrieving-developer-knowledge/SKILL.md",
+      "plugins/health/google-health-developer/skills/finding-google-skills/SKILL.md",
+      "plugins/home/google-home-developer/skills/finding-google-skills/SKILL.md",
+      "skills/ads/data-manager-api-audience-ingestion/SKILL.md",
+      "skills/ads/data-manager-api-event-ingestion/SKILL.md",
+      "skills/ads/data-manager-api-setup/SKILL.md",
+      "skills/ads/data-manager-api-troubleshooting/SKILL.md",
+      "skills/ads/google-ads-api-account-diagnostics/SKILL.md",
+      "skills/ads/google-ads-api-mcp-setup/SKILL.md",
+      "skills/ads/google-ads-api-quickstart/SKILL.md",
+      "skills/ads/google-ads-ios-app-promotion-developer/SKILL.md",
+      "skills/ads/google-mobile-ads-android-migrate-to-next-gen/SKILL.md",
+      "skills/ads/google-mobile-ads-banner/SKILL.md",
+      "skills/ads/google-mobile-ads-get-started/SKILL.md",
+      "skills/ads/google-mobile-ads-interstitial/SKILL.md",
+      "skills/ads/google-mobile-ads-rewarded/SKILL.md",
+      "skills/ads/google-mobile-ads-validate/SKILL.md",
+      "skills/ads/google-publisher-tag-migrate-to-setconfig/SKILL.md",
+      "skills/ads/ima-dai-sdk/SKILL.md",
+      "skills/ads/ima-sdk-client-side/SKILL.md",
+      "skills/analytics/google-analytics-admin-api-basics/SKILL.md",
+      "…and 226 more"
+    ]
+  }
 }

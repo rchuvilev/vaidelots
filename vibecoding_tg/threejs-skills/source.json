@@ -19,5 +19,29 @@
     "archived": false,
     "lastPush": "2026-12-23T18:37:17Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 18,
+    "kind": "collection",
+    "paths": [
+      "skills/threejs-animation/SKILL.md",
+      "skills/threejs-asset-pipeline/SKILL.md",
+      "skills/threejs-audio/SKILL.md",
+      "skills/threejs-exporters/SKILL.md",
+      "skills/threejs-fundamentals/SKILL.md",
+      "skills/threejs-geometry/SKILL.md",
+      "skills/threejs-interaction/SKILL.md",
+      "skills/threejs-labels/SKILL.md",
+      "skills/threejs-lighting/SKILL.md",
+      "skills/threejs-loaders/SKILL.md",
+      "skills/threejs-materials/SKILL.md",
+      "skills/threejs-performance/SKILL.md",
+      "skills/threejs-physics/SKILL.md",
+      "skills/threejs-postprocessing/SKILL.md",
+      "skills/threejs-react-three-fiber/SKILL.md",
+      "skills/threejs-shaders/SKILL.md",
+      "skills/threejs-textures/SKILL.md",
+      "skills/threejs-webxr/SKILL.md"
+    ]
+  }
 }

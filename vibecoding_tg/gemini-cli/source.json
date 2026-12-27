@@ -20,5 +20,36 @@
     "archived": false,
     "lastPush": "2026-12-24T01:27:37Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 25,
+    "kind": "collection",
+    "paths": [
+      ".gemini/skills/agent-tui/SKILL.md",
+      ".gemini/skills/async-pr-review/SKILL.md",
+      ".gemini/skills/behavioral-evals/SKILL.md",
+      ".gemini/skills/ci/SKILL.md",
+      ".gemini/skills/code-reviewer/SKILL.md",
+      ".gemini/skills/docs-changelog/SKILL.md",
+      ".gemini/skills/docs-writer/SKILL.md",
+      ".gemini/skills/github-issue-creator/SKILL.md",
+      ".gemini/skills/pr-address-comments/SKILL.md",
+      ".gemini/skills/pr-creator/SKILL.md",
+      ".gemini/skills/review-duplication/SKILL.md",
+      ".gemini/skills/string-reviewer/SKILL.md",
+      ".gemini/skills/tui-tester/SKILL.md",
+      "packages/cli/src/commands/extensions/examples/skills/skills/greeter/SKILL.md",
+      "packages/core/src/skills/builtin/antigravity-support/SKILL.md",
+      "packages/core/src/skills/builtin/skill-creator/SKILL.md",
+      "packages/sdk/test-data/skills/pirate-skill/SKILL.md",
+      "tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/code_explorer/SKILL.md",
+      "tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/effort/SKILL.md",
+      "tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/quality/SKILL.md",
+      "tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/spec_generator/SKILL.md",
+      "tools/gemini-cli-bot/.gemini/skills/critique/SKILL.md",
+      "tools/gemini-cli-bot/.gemini/skills/memory/SKILL.md",
+      "tools/gemini-cli-bot/.gemini/skills/metrics/SKILL.md",
+      "tools/gemini-cli-bot/.gemini/skills/prs/SKILL.md"
+    ]
+  }
 }

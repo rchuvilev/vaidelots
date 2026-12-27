@@ -20,5 +20,12 @@
     "archived": false,
     "lastPush": "2026-04-20T10:05:04Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 1,
+    "kind": "single",
+    "paths": [
+      "skills/karpathy-guidelines/SKILL.md"
+    ]
+  }
 }

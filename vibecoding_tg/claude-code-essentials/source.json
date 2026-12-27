@@ -19,5 +19,17 @@
     "archived": false,
     "lastPush": "2026-11-16T11:43:18Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 6,
+    "kind": "collection",
+    "paths": [
+      "plugins/basics/skills/ai-tool-designer/SKILL.md",
+      "plugins/basics/skills/beautiful-rails-like-dhh/SKILL.md",
+      "plugins/basics/skills/kamal-deploy/SKILL.md",
+      "plugins/basics/skills/prompt-engineer/SKILL.md",
+      "plugins/chad-review/skills/chad-review/SKILL.md",
+      "plugins/elon-algorithm/skills/elon-algorithm/SKILL.md"
+    ]
+  }
 }

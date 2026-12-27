@@ -19,5 +19,13 @@
     "archived": false,
     "lastPush": "2026-12-17T16:52:45Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 2,
+    "kind": "collection",
+    "paths": [
+      "skills/supabase-postgres-best-practices/SKILL.md",
+      "skills/supabase/SKILL.md"
+    ]
+  }
 }

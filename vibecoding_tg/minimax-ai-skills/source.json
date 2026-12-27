@@ -19,5 +19,34 @@
     "archived": false,
     "lastPush": "2026-11-10T15:35:17Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 23,
+    "kind": "collection",
+    "paths": [
+      ".claude/skills/pr-review/SKILL.md",
+      "plugins/pptx-plugin/skills/color-font-skill/SKILL.md",
+      "plugins/pptx-plugin/skills/design-style-skill/SKILL.md",
+      "plugins/pptx-plugin/skills/ppt-editing-skill/SKILL.md",
+      "plugins/pptx-plugin/skills/ppt-orchestra-skill/SKILL.md",
+      "plugins/pptx-plugin/skills/slide-making-skill/SKILL.md",
+      "skills/android-native-dev/SKILL.md",
+      "skills/buddy-sings/SKILL.md",
+      "skills/flutter-dev/SKILL.md",
+      "skills/frontend-dev/SKILL.md",
+      "skills/fullstack-dev/SKILL.md",
+      "skills/gif-sticker-maker/SKILL.md",
+      "skills/ios-application-dev/SKILL.md",
+      "skills/minimax-docx/SKILL.md",
+      "skills/minimax-multimodal-toolkit/SKILL.md",
+      "skills/minimax-music-gen/SKILL.md",
+      "skills/minimax-music-playlist/SKILL.md",
+      "skills/minimax-pdf/SKILL.md",
+      "skills/minimax-xlsx/SKILL.md",
+      "skills/pptx-generator/SKILL.md",
+      "skills/react-native-dev/SKILL.md",
+      "skills/shader-dev/SKILL.md",
+      "skills/vision-analysis/SKILL.md"
+    ]
+  }
 }

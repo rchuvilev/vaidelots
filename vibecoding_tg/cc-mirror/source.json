@@ -20,5 +20,10 @@
     "archived": false,
     "lastPush": "2026-05-31T20:10:57Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 0,
+    "kind": "none",
+    "paths": []
+  }
 }

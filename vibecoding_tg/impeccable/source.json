@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-12-27T00:49:32Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 26,
+    "kind": "collection",
+    "paths": [
+      ".agent/skills/impeccable/SKILL.md",
+      ".agents/skills/impeccable/SKILL.md",
+      ".claude/skills/impeccable/SKILL.md",
+      ".cursor/skills/impeccable/SKILL.md",
+      ".devin/skills/impeccable/SKILL.md",
+      ".dsh/skills/impeccable/SKILL.md",
+      ".gemini/skills/impeccable/SKILL.md",
+      ".github/skills/impeccable/SKILL.md",
+      ".hermes/skills/impeccable/SKILL.md",
+      ".kiro/skills/impeccable/SKILL.md",
+      ".omp/skills/impeccable/SKILL.md",
+      ".opencode/skills/impeccable/SKILL.md",
+      ".pi/skills/impeccable/SKILL.md",
+      ".qoder/skills/impeccable/SKILL.md",
+      ".rovodev/skills/impeccable/SKILL.md",
+      ".trae-cn/skills/impeccable/SKILL.md",
+      ".trae/skills/impeccable/SKILL.md",
+      ".veto/skills/impeccable/SKILL.md",
+      ".vibe/skills/impeccable/SKILL.md",
+      "cursor-plugin/skills/impeccable/SKILL.md",
+      "plugin/skills/impeccable/SKILL.md",
+      "tests/oracle/workspaces/ctx-pin/.agents/skills/impeccable/SKILL.md",
+      "tests/oracle/workspaces/ctx-pin/.claude/skills/audit/SKILL.md",
+      "tests/oracle/workspaces/ctx-pin/.claude/skills/impeccable/SKILL.md",
+      "tests/oracle/workspaces/ctx-pin/.cursor/skills/impeccable/SKILL.md",
+      "…and 1 more"
+    ]
+  }
 }

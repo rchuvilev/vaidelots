@@ -19,5 +19,12 @@
     "archived": false,
     "lastPush": "2026-12-25T23:47:45Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 1,
+    "kind": "single",
+    "paths": [
+      "skills/video-explainer/SKILL.md"
+    ]
+  }
 }

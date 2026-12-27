@@ -20,5 +20,37 @@
     "archived": false,
     "lastPush": "2026-12-23T22:32:00Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 26,
+    "kind": "collection",
+    "paths": [
+      "skills/accessibility-engineering/SKILL.md",
+      "skills/api-and-interface-design/SKILL.md",
+      "skills/browser-testing-with-devtools/SKILL.md",
+      "skills/ci-cd-and-automation/SKILL.md",
+      "skills/code-review-and-quality/SKILL.md",
+      "skills/code-simplification/SKILL.md",
+      "skills/constraint-driven-development/SKILL.md",
+      "skills/context-engineering/SKILL.md",
+      "skills/debugging-and-error-recovery/SKILL.md",
+      "skills/deprecation-and-migration/SKILL.md",
+      "skills/documentation-and-adrs/SKILL.md",
+      "skills/doubt-driven-development/SKILL.md",
+      "skills/frontend-ui-engineering/SKILL.md",
+      "skills/git-workflow-and-versioning/SKILL.md",
+      "skills/idea-refine/SKILL.md",
+      "skills/incremental-implementation/SKILL.md",
+      "skills/interview-me/SKILL.md",
+      "skills/observability-and-instrumentation/SKILL.md",
+      "skills/performance-optimization/SKILL.md",
+      "skills/planning-and-task-breakdown/SKILL.md",
+      "skills/security-and-hardening/SKILL.md",
+      "skills/shipping-and-launch/SKILL.md",
+      "skills/source-driven-development/SKILL.md",
+      "skills/spec-driven-development/SKILL.md",
+      "skills/test-driven-development/SKILL.md",
+      "…and 1 more"
+    ]
+  }
 }

@@ -21,5 +21,15 @@
     "archived": false,
     "lastPush": "2026-12-22T18:36:35Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 4,
+    "kind": "collection",
+    "paths": [
+      ".claude/skills/cookbook-audit/SKILL.md",
+      "skills/custom_skills/analyzing-financial-statements/SKILL.md",
+      "skills/custom_skills/applying-brand-guidelines/SKILL.md",
+      "skills/custom_skills/creating-financial-models/SKILL.md"
+    ]
+  }
 }

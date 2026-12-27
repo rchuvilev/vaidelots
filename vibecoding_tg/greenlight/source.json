@@ -19,5 +19,14 @@
     "archived": false,
     "lastPush": "2026-08-05T21:40:07Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 3,
+    "kind": "collection",
+    "paths": [
+      "SKILL.md",
+      "codex-skill/SKILL.md",
+      "skills/greenlight/SKILL.md"
+    ]
+  }
 }

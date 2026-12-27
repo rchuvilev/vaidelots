@@ -19,5 +19,13 @@
     "archived": false,
     "lastPush": "2026-10-06T09:38:39Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 2,
+    "kind": "collection",
+    "paths": [
+      ".agents/skills/agent-browser/SKILL.md",
+      "skills/goldie/SKILL.md"
+    ]
+  }
 }

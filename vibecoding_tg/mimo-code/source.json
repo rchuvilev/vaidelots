@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-12-27T02:29:11Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 75,
+    "kind": "collection",
+    "paths": [
+      ".agents/skills/drive-mimo/SKILL.md",
+      ".agents/skills/effect/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/arxiv/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/claude-code/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/codex/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/compose-next/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/workflows/analyze-data-quality/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/workflows/build-dashboard/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/workflows/build-report/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/workflows/build-report/report-to-google-doc/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/workflows/build-report/report-to-google-slides/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/workflows/build-report/report-to-pdf/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/workflows/create-data-context/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/workflows/design-kpis/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/workflows/gather-business-context/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/workflows/index/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/workflows/jupyter-notebooks/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/workflows/kpi-reporting/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/workflows/market-sizing/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/workflows/metric-diagnostics/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/workflows/product-business-analysis/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/workflows/validate-data/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/data-analytics/workflows/visualize-data/SKILL.md",
+      "packages/cli/src/skill/builtin/.bundle/deep-research/SKILL.md",
+      "…and 50 more"
+    ]
+  }
 }

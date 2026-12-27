@@ -19,5 +19,18 @@
     "archived": false,
     "lastPush": "2026-11-25T18:20:31Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 7,
+    "kind": "collection",
+    "paths": [
+      "skills/claude/SKILL.md",
+      "skills/codex/SKILL.md",
+      "skills/datacheck/SKILL.md",
+      "skills/hallucinator/SKILL.md",
+      "skills/napkin/SKILL.md",
+      "skills/plain-writing/SKILL.md",
+      "skills/viz/SKILL.md"
+    ]
+  }
 }

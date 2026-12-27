@@ -20,5 +20,24 @@
     "archived": false,
     "lastPush": "2026-12-27T07:07:35Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 13,
+    "kind": "collection",
+    "paths": [
+      ".claude/skills/banner-design/SKILL.md",
+      ".claude/skills/brand/SKILL.md",
+      ".claude/skills/design-system/SKILL.md",
+      ".claude/skills/design/SKILL.md",
+      ".claude/skills/slides/SKILL.md",
+      ".claude/skills/ui-styling/SKILL.md",
+      ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "cli/assets/skills/banner-design/SKILL.md",
+      "cli/assets/skills/brand/SKILL.md",
+      "cli/assets/skills/design-system/SKILL.md",
+      "cli/assets/skills/design/SKILL.md",
+      "cli/assets/skills/slides/SKILL.md",
+      "cli/assets/skills/ui-styling/SKILL.md"
+    ]
+  }
 }

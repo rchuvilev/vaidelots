@@ -19,5 +19,14 @@
     "archived": false,
     "lastPush": "2026-05-25T04:36:47Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 3,
+    "kind": "collection",
+    "paths": [
+      ".agents/skills/debug-agent/SKILL.md",
+      ".agents/skills/web-performance/SKILL.md",
+      "packages/debug-agent/skill/SKILL.md"
+    ]
+  }
 }

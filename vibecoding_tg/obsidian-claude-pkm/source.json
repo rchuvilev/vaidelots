@@ -19,5 +19,24 @@
     "archived": false,
     "lastPush": "2026-02-18T02:01:08Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 13,
+    "kind": "collection",
+    "paths": [
+      "vault-template/.claude/skills/adopt/SKILL.md",
+      "vault-template/.claude/skills/check-links/SKILL.md",
+      "vault-template/.claude/skills/daily/SKILL.md",
+      "vault-template/.claude/skills/goal-tracking/SKILL.md",
+      "vault-template/.claude/skills/monthly/SKILL.md",
+      "vault-template/.claude/skills/obsidian-vault-ops/SKILL.md",
+      "vault-template/.claude/skills/onboard/SKILL.md",
+      "vault-template/.claude/skills/project/SKILL.md",
+      "vault-template/.claude/skills/push/SKILL.md",
+      "vault-template/.claude/skills/review/SKILL.md",
+      "vault-template/.claude/skills/search/SKILL.md",
+      "vault-template/.claude/skills/upgrade/SKILL.md",
+      "vault-template/.claude/skills/weekly/SKILL.md"
+    ]
+  }
 }

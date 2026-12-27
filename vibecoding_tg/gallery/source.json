@@ -19,5 +19,34 @@
     "archived": false,
     "lastPush": "2026-12-23T16:54:36Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 23,
+    "kind": "collection",
+    "paths": [
+      "Android/src/app/src/main/assets/skills/calculate-hash/SKILL.md",
+      "Android/src/app/src/main/assets/skills/create-calendar-event/SKILL.md",
+      "Android/src/app/src/main/assets/skills/interactive-map/SKILL.md",
+      "Android/src/app/src/main/assets/skills/kitchen-adventure/SKILL.md",
+      "Android/src/app/src/main/assets/skills/learn-something-new/SKILL.md",
+      "Android/src/app/src/main/assets/skills/mood-tracker/SKILL.md",
+      "Android/src/app/src/main/assets/skills/qr-code/SKILL.md",
+      "Android/src/app/src/main/assets/skills/query-wikipedia/SKILL.md",
+      "Android/src/app/src/main/assets/skills/read-calendar-events/SKILL.md",
+      "Android/src/app/src/main/assets/skills/schedule-notification/SKILL.md",
+      "Android/src/app/src/main/assets/skills/send-email/SKILL.md",
+      "Android/src/app/src/main/assets/skills/text-spinner/SKILL.md",
+      "skills/built-in/calculate-hash/SKILL.md",
+      "skills/built-in/interactive-map/SKILL.md",
+      "skills/built-in/kitchen-adventure/SKILL.md",
+      "skills/built-in/mood-tracker/SKILL.md",
+      "skills/built-in/qr-code/SKILL.md",
+      "skills/built-in/query-wikipedia/SKILL.md",
+      "skills/built-in/send-email/SKILL.md",
+      "skills/built-in/text-spinner/SKILL.md",
+      "skills/featured/mood-music/SKILL.md",
+      "skills/featured/restaurant-roulette/SKILL.md",
+      "skills/featured/virtual-piano/SKILL.md"
+    ]
+  }
 }

@@ -19,5 +19,16 @@
     "archived": false,
     "lastPush": "2026-12-27T02:12:26Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 5,
+    "kind": "collection",
+    "paths": [
+      "plugins/claude-code/skills/skillopt-sleep/SKILL.md",
+      "plugins/codex/skills/skillopt-sleep/SKILL.md",
+      "plugins/cursor/skills/skillopt-sleep/SKILL.md",
+      "plugins/dsh/skills/skillopt-sleep/SKILL.md",
+      "plugins/openclaw/SKILL.md"
+    ]
+  }
 }

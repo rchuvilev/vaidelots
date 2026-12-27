@@ -20,5 +20,35 @@
     "archived": false,
     "lastPush": "2026-12-26T19:56:38Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 24,
+    "kind": "collection",
+    "paths": [
+      "be-ambitious/SKILL.md",
+      "be-delusional/SKILL.md",
+      "be-superintelligent/SKILL.md",
+      "codex-dynamic-workflows/SKILL.md",
+      "codex-relay/SKILL.md",
+      "discover-your-genius/SKILL.md",
+      "earn-your-tokens/SKILL.md",
+      "explain-this/SKILL.md",
+      "fable-5-2-prompt-audit/SKILL.md",
+      "go-deeper/SKILL.md",
+      "harness-audit/SKILL.md",
+      "modsmith/SKILL.md",
+      "move-37/SKILL.md",
+      "prompt-audit/SKILL.md",
+      "slop-editor/skills/slop-cold-read/SKILL.md",
+      "slop-editor/skills/slop-cut/SKILL.md",
+      "slop-editor/skills/slop-editor/SKILL.md",
+      "slop-editor/skills/slop-outline/SKILL.md",
+      "slop-editor/skills/slop-play/SKILL.md",
+      "slop-editor/skills/slop-short/SKILL.md",
+      "slop-editor/skills/slop-think/SKILL.md",
+      "slop-editor/skills/slop-variations/SKILL.md",
+      "who-said-that/SKILL.md",
+      "worldview-eval/SKILL.md"
+    ]
+  }
 }

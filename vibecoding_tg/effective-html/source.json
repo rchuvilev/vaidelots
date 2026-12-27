@@ -19,5 +19,19 @@
     "archived": false,
     "lastPush": "2026-12-24T20:19:47Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 8,
+    "kind": "collection",
+    "paths": [
+      "skills/big-pics-little-words/SKILL.md",
+      "skills/design-artifact/SKILL.md",
+      "skills/html-diagram/SKILL.md",
+      "skills/html-plan/SKILL.md",
+      "skills/html-prototype/SKILL.md",
+      "skills/html-wireframe/SKILL.md",
+      "skills/html/SKILL.md",
+      "skills/one-pager/SKILL.md"
+    ]
+  }
 }

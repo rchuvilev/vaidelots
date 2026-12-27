@@ -19,5 +19,16 @@
     "archived": false,
     "lastPush": "2026-12-23T06:25:26Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 5,
+    "kind": "collection",
+    "paths": [
+      ".automations/pr-labeling/skills/pr-labeling/SKILL.md",
+      ".automations/triage/skills/triage/SKILL.md",
+      ".vc/automations/workflows/pr-labeling/skills/pr-labeling/SKILL.md",
+      ".vc/automations/workflows/triage/skills/triage/SKILL.md",
+      "skills/find-skills/SKILL.md"
+    ]
+  }
 }

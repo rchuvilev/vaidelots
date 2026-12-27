@@ -19,5 +19,37 @@
     "archived": false,
     "lastPush": "2026-12-27T07:25:49Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 53,
+    "kind": "collection",
+    "paths": [
+      "plugins/oh-my-codex/skills/ai-slop-cleaner/SKILL.md",
+      "plugins/oh-my-codex/skills/analyze/SKILL.md",
+      "plugins/oh-my-codex/skills/ask/SKILL.md",
+      "plugins/oh-my-codex/skills/autopilot/SKILL.md",
+      "plugins/oh-my-codex/skills/autoresearch/SKILL.md",
+      "plugins/oh-my-codex/skills/best-practice-research/SKILL.md",
+      "plugins/oh-my-codex/skills/cancel/SKILL.md",
+      "plugins/oh-my-codex/skills/code-review/SKILL.md",
+      "plugins/oh-my-codex/skills/configure-notifications/SKILL.md",
+      "plugins/oh-my-codex/skills/deep-interview/SKILL.md",
+      "plugins/oh-my-codex/skills/design/SKILL.md",
+      "plugins/oh-my-codex/skills/doctor/SKILL.md",
+      "plugins/oh-my-codex/skills/hud/SKILL.md",
+      "plugins/oh-my-codex/skills/omx-setup/SKILL.md",
+      "plugins/oh-my-codex/skills/performance-goal/SKILL.md",
+      "plugins/oh-my-codex/skills/plan/SKILL.md",
+      "plugins/oh-my-codex/skills/ralplan/SKILL.md",
+      "plugins/oh-my-codex/skills/skill/SKILL.md",
+      "plugins/oh-my-codex/skills/team/SKILL.md",
+      "plugins/oh-my-codex/skills/ultragoal/SKILL.md",
+      "plugins/oh-my-codex/skills/ultraqa/SKILL.md",
+      "plugins/oh-my-codex/skills/visual-ralph/SKILL.md",
+      "plugins/oh-my-codex/skills/wiki/SKILL.md",
+      "plugins/oh-my-codex/skills/worker/SKILL.md",
+      "skills/ai-slop-cleaner/SKILL.md",
+      "…and 28 more"
+    ]
+  }
 }

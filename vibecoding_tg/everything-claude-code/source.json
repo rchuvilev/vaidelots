@@ -20,5 +20,37 @@
     "archived": false,
     "lastPush": "2026-12-23T12:51:01Z"
   },
-  "fetchedAt": "2026-12-27"
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 1143,
+    "kind": "collection",
+    "paths": [
+      ".agents/skills/agent-introspection-debugging/SKILL.md",
+      ".agents/skills/agent-sort/SKILL.md",
+      ".agents/skills/api-design/SKILL.md",
+      ".agents/skills/article-writing/SKILL.md",
+      ".agents/skills/backend-patterns/SKILL.md",
+      ".agents/skills/benchmark-methodology/SKILL.md",
+      ".agents/skills/brand-discovery/SKILL.md",
+      ".agents/skills/brand-voice/SKILL.md",
+      ".agents/skills/bun-runtime/SKILL.md",
+      ".agents/skills/change-impact/SKILL.md",
+      ".agents/skills/coding-standards/SKILL.md",
+      ".agents/skills/competitive-platform-analysis/SKILL.md",
+      ".agents/skills/competitive-report-structure/SKILL.md",
+      ".agents/skills/content-engine/SKILL.md",
+      ".agents/skills/context-and-decisions/SKILL.md",
+      ".agents/skills/crosspost/SKILL.md",
+      ".agents/skills/deep-research/SKILL.md",
+      ".agents/skills/dmux-workflows/SKILL.md",
+      ".agents/skills/docs-governance/SKILL.md",
+      ".agents/skills/documentation-lookup/SKILL.md",
+      ".agents/skills/e2e-testing/SKILL.md",
+      ".agents/skills/ecc-contribution-review/SKILL.md",
+      ".agents/skills/ecc-conventions/SKILL.md",
+      ".agents/skills/eval-harness/SKILL.md",
+      ".agents/skills/exa-search/SKILL.md",
+      "…and 1118 more"
+    ]
+  }
 }
