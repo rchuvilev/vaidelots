@@ -1,0 +1,690 @@
+{
+ "generated": "2026-12-28",
+ "about": "Distinct source platforms behind this collection. A platform is the service a skill is distributed or discovered through; a project's own homepage is not a platform and is counted separately.",
+ "totals": {
+  "sourceRepos": 155,
+  "uniqueSkills": 5468,
+  "skillFiles": 6741,
+  "distinctGithubOwners": 134,
+  "projectHomepages": 65
+ },
+ "platforms": [
+  {
+   "platform": "GitHub",
+   "kind": "code hosting",
+   "note": "Every skill repository in this collection.",
+   "skillRepos": 155,
+   "urls": [
+    "https://github.com/199-biotechnologies/motion-dev-animations-skill",
+    "https://github.com/AgentPhone-AI/skills",
+    "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "https://github.com/CloudAI-X/claude-workflow-v2",
+    "https://github.com/CloudAI-X/threejs-skills",
+    "https://github.com/ComposioHQ/awesome-claude-skills",
+    "https://github.com/DannyMac180/skills",
+    "https://github.com/GoogleChrome/modern-web-guidance",
+    "https://github.com/Imbad0202/academic-research-skills",
+    "https://github.com/Jaksenc/icon-design",
+    "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "https://github.com/Kappaemme-git/codex-bug-reproducer",
+    "https://github.com/Kappaemme-git/codex-complexity-optimizer",
+    "https://github.com/Kappaemme-git/codex-first-customer-finder-skill",
+    "https://github.com/Kappaemme-git/codex-mac-storage-cleanup",
+    "https://github.com/Leonxlnx/taste-skill",
+    "https://github.com/LottieFiles/motion-design-skill",
+    "https://github.com/Memento-Teams/Memento-Skills",
+    "https://github.com/MengTo/Skills",
+    "https://github.com/MiniMax-AI/skills",
+    "https://github.com/NVIDIA/SkillSpector",
+    "https://github.com/Nutlope/hallmark",
+    "https://github.com/OpenMinis/OpenMinis",
+    "https://github.com/OthmanAdi/planning-with-files",
+    "https://github.com/PleasePrompto/notebooklm-skill",
+    "https://github.com/RevylAI/greenlight",
+    "https://github.com/SamuelZ12/research-sources",
+    "https://github.com/SawyerHood/dev-browser",
+    "https://github.com/ShenSeanChen/waku-agent",
+    "https://github.com/SimoneAvogadro/android-reverse-engineering-skill",
+    "https://github.com/SunWeb3Sec/llm-sast-scanner",
+    "https://github.com/Tencent/BrowserSkill",
+    "https://github.com/Unity-Technologies/unity-agent-plugin",
+    "https://github.com/VoltAgent/awesome-openclaw-skills",
+    "https://github.com/XiaomiMiMo/MiMo-Code",
+    "https://github.com/Yeachan-Heo/oh-my-codex",
+    "https://github.com/ZeroPointRepo/awesome-hermes-skills",
+    "https://github.com/addyosmani/agent-skills",
+    "https://github.com/adithya-s-k/FineEnvs",
+    "https://github.com/adithya-s-k/manim_skill"
+   ],
+   "distinctUrls": 155
+  },
+  {
+   "platform": "Telegram",
+   "kind": "discovery channel",
+   "note": "The channels the skills were found in.",
+   "skillRepos": 155,
+   "urls": [
+    "https://t.me/FrontendPortal",
+    "https://t.me/vibecoding_tg"
+   ],
+   "distinctUrls": 2
+  },
+  {
+   "platform": "npm",
+   "kind": "package registry",
+   "note": "Skills whose repo publishes a public npm package.",
+   "skillRepos": 24,
+   "urls": [
+    "https://www.npmjs.com/package/@am-will/codexskills",
+    "https://www.npmjs.com/package/@brightdata/mcp",
+    "https://www.npmjs.com/package/@llamaindex/semtools",
+    "https://www.npmjs.com/package/agent-browser",
+    "https://www.npmjs.com/package/awesome-claude",
+    "https://www.npmjs.com/package/biome-plugin-no-type-assertion",
+    "https://www.npmjs.com/package/cc-mirror",
+    "https://www.npmjs.com/package/chrome-devtools-mcp",
+    "https://www.npmjs.com/package/claude-code-templates",
+    "https://www.npmjs.com/package/codex-bug-reproducer",
+    "https://www.npmjs.com/package/codex-complexity-optimizer",
+    "https://www.npmjs.com/package/codex-first-customer-finder-skill",
+    "https://www.npmjs.com/package/codex-mac-storage-cleanup",
+    "https://www.npmjs.com/package/dev-browser",
+    "https://www.npmjs.com/package/ecc-universal",
+    "https://www.npmjs.com/package/goldie",
+    "https://www.npmjs.com/package/hallmark",
+    "https://www.npmjs.com/package/impeccable",
+    "https://www.npmjs.com/package/modern-web-guidance",
+    "https://www.npmjs.com/package/oh-my-codex",
+    "https://www.npmjs.com/package/openskills",
+    "https://www.npmjs.com/package/sculta-3d",
+    "https://www.npmjs.com/package/skills",
+    "https://www.npmjs.com/package/visual-explainer"
+   ],
+   "distinctUrls": 24
+  },
+  {
+   "platform": "Skill directories",
+   "kind": "skill catalogue",
+   "note": "Sites that exist to index/serve agent skills.",
+   "skillRepos": 12,
+   "urls": [
+    "https://ag-kit.unikorn.vn",
+    "https://awesomeclaude.ai",
+    "https://clawskills.sh/",
+    "https://code.claude.com/docs/en/overview",
+    "https://code.claude.com/docs/en/plugins",
+    "https://gamedev-skills.github.io/awesome-gamedev-agent-skills/",
+    "https://skills.addy.ie",
+    "https://skills.sh",
+    "https://skills.sh/adithya-s-k/manim_skill",
+    "https://skills.sh/apify/agent-skills",
+    "https://skills.sh/blader/humanizer",
+    "https://skills.wheresryan.sh/anatomy"
+   ],
+   "distinctUrls": 12
+  },
+  {
+   "platform": "Hugging Face",
+   "kind": "model hub",
+   "note": "Skill repos whose homepage is a HF space or model.",
+   "skillRepos": 2,
+   "urls": [
+    "https://huggingface.co",
+    "https://huggingface.co/FineEnvs"
+   ],
+   "distinctUrls": 2
+  }
+ ],
+ "githubOwners": [
+  {
+   "owner": "anthropics",
+   "repos": 5
+  },
+  {
+   "owner": "Kappaemme-git",
+   "repos": 4
+  },
+  {
+   "owner": "vercel-labs",
+   "repos": 3
+  },
+  {
+   "owner": "microsoft",
+   "repos": 3
+  },
+  {
+   "owner": "numman-ali",
+   "repos": 2
+  },
+  {
+   "owner": "blader",
+   "repos": 2
+  },
+  {
+   "owner": "CloudAI-X",
+   "repos": 2
+  },
+  {
+   "owner": "millionco",
+   "repos": 2
+  },
+  {
+   "owner": "hyperbrowserai",
+   "repos": 2
+  },
+  {
+   "owner": "google-gemini",
+   "repos": 2
+  },
+  {
+   "owner": "run-llama",
+   "repos": 2
+  },
+  {
+   "owner": "adithya-s-k",
+   "repos": 2
+  },
+  {
+   "owner": "openai",
+   "repos": 2
+  },
+  {
+   "owner": "cloudflare",
+   "repos": 2
+  },
+  {
+   "owner": "Imbad0202",
+   "repos": 1
+  },
+  {
+   "owner": "memodb-io",
+   "repos": 1
+  },
+  {
+   "owner": "janestreet",
+   "repos": 1
+  },
+  {
+   "owner": "browserbase",
+   "repos": 1
+  },
+  {
+   "owner": "addyosmani",
+   "repos": 1
+  },
+  {
+   "owner": "supabase",
+   "repos": 1
+  },
+  {
+   "owner": "apify",
+   "repos": 1
+  },
+  {
+   "owner": "sleekdotdesign",
+   "repos": 1
+  },
+  {
+   "owner": "muratcankoylan",
+   "repos": 1
+  },
+  {
+   "owner": "aws",
+   "repos": 1
+  },
+  {
+   "owner": "numbergroup",
+   "repos": 1
+  },
+  {
+   "owner": "elayadesign",
+   "repos": 1
+  },
+  {
+   "owner": "wheresryan22",
+   "repos": 1
+  },
+  {
+   "owner": "multica-ai",
+   "repos": 1
+  },
+  {
+   "owner": "SimoneAvogadro",
+   "repos": 1
+  },
+  {
+   "owner": "vudovn",
+   "repos": 1
+  },
+  {
+   "owner": "mohi-devhub",
+   "repos": 1
+  },
+  {
+   "owner": "danyuchn",
+   "repos": 1
+  },
+  {
+   "owner": "webfuse-com",
+   "repos": 1
+  },
+  {
+   "owner": "ComposioHQ",
+   "repos": 1
+  },
+  {
+   "owner": "VoltAgent",
+   "repos": 1
+  },
+  {
+   "owner": "composio-community",
+   "repos": 1
+  },
+  {
+   "owner": "gamedev-skills",
+   "repos": 1
+  },
+  {
+   "owner": "ZeroPointRepo",
+   "repos": 1
+  },
+  {
+   "owner": "maobao-ai",
+   "repos": 1
+  },
+  {
+   "owner": "oil-oil",
+   "repos": 1
+  },
+  {
+   "owner": "albertodeago",
+   "repos": 1
+  },
+  {
+   "owner": "virgiliojr94",
+   "repos": 1
+  },
+  {
+   "owner": "latent-spaces",
+   "repos": 1
+  },
+  {
+   "owner": "brightdata",
+   "repos": 1
+  },
+  {
+   "owner": "Tencent",
+   "repos": 1
+  },
+  {
+   "owner": "sterlingcrispin",
+   "repos": 1
+  },
+  {
+   "owner": "letitbk",
+   "repos": 1
+  },
+  {
+   "owner": "shanraisshan",
+   "repos": 1
+  },
+  {
+   "owner": "nityeshaga",
+   "repos": 1
+  },
+  {
+   "owner": "davila7",
+   "repos": 1
+  },
+  {
+   "owner": "ykdojo",
+   "repos": 1
+  },
+  {
+   "owner": "haidrrrry",
+   "repos": 1
+  },
+  {
+   "owner": "K-Dense-AI",
+   "repos": 1
+  },
+  {
+   "owner": "bradautomates",
+   "repos": 1
+  },
+  {
+   "owner": "googleworkspace",
+   "repos": 1
+  },
+  {
+   "owner": "cline",
+   "repos": 1
+  },
+  {
+   "owner": "sanyuan0704",
+   "repos": 1
+  },
+  {
+   "owner": "am-will",
+   "repos": 1
+  },
+  {
+   "owner": "gokayfem",
+   "repos": 1
+  },
+  {
+   "owner": "dair-ai",
+   "repos": 1
+  },
+  {
+   "owner": "deepseek-ai",
+   "repos": 1
+  },
+  {
+   "owner": "bergside",
+   "repos": 1
+  },
+  {
+   "owner": "SawyerHood",
+   "repos": 1
+  },
+  {
+   "owner": "jgraph",
+   "repos": 1
+  },
+  {
+   "owner": "plannotator",
+   "repos": 1
+  },
+  {
+   "owner": "affaan-m",
+   "repos": 1
+  },
+  {
+   "owner": "wrong-nebula",
+   "repos": 1
+  },
+  {
+   "owner": "google-ai-edge",
+   "repos": 1
+  },
+  {
+   "owner": "ghostty-org",
+   "repos": 1
+  },
+  {
+   "owner": "open-gitagent",
+   "repos": 1
+  },
+  {
+   "owner": "software-mansion-labs",
+   "repos": 1
+  },
+  {
+   "owner": "RevylAI",
+   "repos": 1
+  },
+  {
+   "owner": "greensock",
+   "repos": 1
+  },
+  {
+   "owner": "Nutlope",
+   "repos": 1
+  },
+  {
+   "owner": "nexu-io",
+   "repos": 1
+  },
+  {
+   "owner": "google-research",
+   "repos": 1
+  },
+  {
+   "owner": "Jaksenc",
+   "repos": 1
+  },
+  {
+   "owner": "pbakaus",
+   "repos": 1
+  },
+  {
+   "owner": "sybil-solutions",
+   "repos": 1
+  },
+  {
+   "owner": "jerryjliu",
+   "repos": 1
+  },
+  {
+   "owner": "SunWeb3Sec",
+   "repos": 1
+  },
+  {
+   "owner": "ksimback",
+   "repos": 1
+  },
+  {
+   "owner": "diffusionstudio",
+   "repos": 1
+  },
+  {
+   "owner": "coreyhaines31",
+   "repos": 1
+  },
+  {
+   "owner": "Memento-Teams",
+   "repos": 1
+  },
+  {
+   "owner": "XiaomiMiMo",
+   "repos": 1
+  },
+  {
+   "owner": "GoogleChrome",
+   "repos": 1
+  },
+  {
+   "owner": "LottieFiles",
+   "repos": 1
+  },
+  {
+   "owner": "199-biotechnologies",
+   "repos": 1
+  },
+  {
+   "owner": "charlie947",
+   "repos": 1
+  },
+  {
+   "owner": "czlonkowski",
+   "repos": 1
+  },
+  {
+   "owner": "PleasePrompto",
+   "repos": 1
+  },
+  {
+   "owner": "dominikmartn",
+   "repos": 1
+  },
+  {
+   "owner": "ballred",
+   "repos": 1
+  },
+  {
+   "owner": "obsidianmd",
+   "repos": 1
+  },
+  {
+   "owner": "Yeachan-Heo",
+   "repos": 1
+  },
+  {
+   "owner": "OpenMinis",
+   "repos": 1
+  },
+  {
+   "owner": "patch-gg",
+   "repos": 1
+  },
+  {
+   "owner": "OthmanAdi",
+   "repos": 1
+  },
+  {
+   "owner": "cursor",
+   "repos": 1
+  },
+  {
+   "owner": "phuryn",
+   "repos": 1
+  },
+  {
+   "owner": "nidhinjs",
+   "repos": 1
+  },
+  {
+   "owner": "SamuelZ12",
+   "repos": 1
+  },
+  {
+   "owner": "ryanbbrown",
+   "repos": 1
+  },
+  {
+   "owner": "zhaoxuya520",
+   "repos": 1
+  },
+  {
+   "owner": "oso95",
+   "repos": 1
+  },
+  {
+   "owner": "yusufkaraaslan",
+   "repos": 1
+  },
+  {
+   "owner": "meodai",
+   "repos": 1
+  },
+  {
+   "owner": "rohitg00",
+   "repos": 1
+  },
+  {
+   "owner": "mattpocock",
+   "repos": 1
+  },
+  {
+   "owner": "DannyMac180",
+   "repos": 1
+  },
+  {
+   "owner": "remotion-dev",
+   "repos": 1
+  },
+  {
+   "owner": "huggingface",
+   "repos": 1
+  },
+  {
+   "owner": "MiniMax-AI",
+   "repos": 1
+  },
+  {
+   "owner": "emilkowalski",
+   "repos": 1
+  },
+  {
+   "owner": "MengTo",
+   "repos": 1
+  },
+  {
+   "owner": "docker",
+   "repos": 1
+  },
+  {
+   "owner": "google",
+   "repos": 1
+  },
+  {
+   "owner": "AgentPhone-AI",
+   "repos": 1
+  },
+  {
+   "owner": "mgechev",
+   "repos": 1
+  },
+  {
+   "owner": "NVIDIA",
+   "repos": 1
+  },
+  {
+   "owner": "nilbuild",
+   "repos": 1
+  },
+  {
+   "owner": "hardikpandya",
+   "repos": 1
+  },
+  {
+   "owner": "Leonxlnx",
+   "repos": 1
+  },
+  {
+   "owner": "tinyfish-io",
+   "repos": 1
+  },
+  {
+   "owner": "superdesigndev",
+   "repos": 1
+  },
+  {
+   "owner": "vercel",
+   "repos": 1
+  },
+  {
+   "owner": "nextlevelbuilder",
+   "repos": 1
+  },
+  {
+   "owner": "petergyang",
+   "repos": 1
+  },
+  {
+   "owner": "Unity-Technologies",
+   "repos": 1
+  },
+  {
+   "owner": "nicobailon",
+   "repos": 1
+  },
+  {
+   "owner": "ShenSeanChen",
+   "repos": 1
+  },
+  {
+   "owner": "ChromeDevTools",
+   "repos": 1
+  },
+  {
+   "owner": "heygen-com",
+   "repos": 1
+  }
+ ],
+ "channels": [
+  {
+   "channel": "https://t.me/vibecoding_tg",
+   "skillRepos": 153,
+   "history": "2021-09-04..2026-12-27",
+   "messages": 4218
+  },
+  {
+   "channel": "https://t.me/FrontendPortal",
+   "skillRepos": 2,
+   "history": "2024-12-27..2026-12-24 (2-year window)",
+   "messages": 1341
+  }
+ ]
+}
