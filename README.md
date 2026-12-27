@@ -11,13 +11,17 @@ bundled resources.
 
 ```
 agents/         one folder per agent, each with its own instructions
-cli-tools/      skills that drive command-line tools
-swm-model/      skills for SWM model work
-mcp-servers/    skills for Model Context Protocol servers
-3rd-party/      skills vendored from external sources
+  mcp-servers/    skills for Model Context Protocol servers
+boilerplate/    starter skills, by category
+  cli-tools/      skills that drive command-line tools
+  swm-model/      skills for SWM model work
+  3rd-party/      skills vendored from external sources
 vibecoding_tg/  skills harvested from the @vibecoding_tg channel
 FrontendPortal/ skills harvested from the @FrontendPortal channel (last 2 years)
 ```
+
+[`TOPICS.md`](TOPICS.md) clusters every `SKILL.md` in the repository into 30
+topics; [`topics.json`](topics.json) is the same data with full membership.
 
 `agents/` holds the actors; the remaining folders hold the skills those actors
 can load. See [`agents/README.md`](agents/README.md) for the agent layout.
