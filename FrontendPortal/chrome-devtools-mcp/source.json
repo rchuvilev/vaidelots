@@ -1,0 +1,37 @@
+{
+  "name": "chrome-devtools-mcp",
+  "title": "chrome-devtools-mcp",
+  "description": "Chrome DevTools for coding agents",
+  "repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "site": "https://developer.chrome.com/docs/devtools/agents",
+  "npm": "https://www.npmjs.com/package/chrome-devtools-mcp",
+  "discoveredVia": {
+    "channel": "https://t.me/FrontendPortal",
+    "posts": [
+      "https://t.me/FrontendPortal/3354"
+    ],
+    "firstMentioned": "2026-04-13",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 64838,
+    "license": "BSD-3-Clause",
+    "archived": false,
+    "lastPush": "2026-12-25T12:44:42Z"
+  },
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 8,
+    "kind": "collection",
+    "paths": [
+      "skills/a11y-debugging/SKILL.md",
+      "skills/chrome-devtools-cli/SKILL.md",
+      "skills/chrome-devtools/SKILL.md",
+      "skills/cookie-debugging/SKILL.md",
+      "skills/debug-optimize-lcp/SKILL.md",
+      "skills/inspect-in-devtools/SKILL.md",
+      "skills/memory-leak-debugging/SKILL.md",
+      "skills/troubleshooting/SKILL.md"
+    ]
+  }
+}

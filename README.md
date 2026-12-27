@@ -15,7 +15,8 @@ cli-tools/      skills that drive command-line tools
 swm-model/      skills for SWM model work
 mcp-servers/    skills for Model Context Protocol servers
 3rd-party/      skills vendored from external sources
-vibecoding_tg/  skills harvested from the @vibecoding_tg channel (provenance only)
+vibecoding_tg/  skills harvested from the @vibecoding_tg channel
+FrontendPortal/ skills harvested from the @FrontendPortal channel (last 2 years)
 ```
 
 `agents/` holds the actors; the remaining folders hold the skills those actors

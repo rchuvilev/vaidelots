@@ -1,0 +1,54 @@
+{
+  "name": "hyperframes",
+  "title": "hyperframes",
+  "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+  "repo": "https://github.com/heygen-com/hyperframes",
+  "site": "https://hyperframes.studio",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/FrontendPortal",
+    "posts": [
+      "https://t.me/FrontendPortal/3373"
+    ],
+    "firstMentioned": "2026-04-28",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 114748,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-12-27T12:50:17Z"
+  },
+  "fetchedAt": "2026-12-27",
+  "vendored": {
+    "skillFiles": 31,
+    "kind": "collection",
+    "paths": [
+      ".agents/skills/captions-overlay/SKILL.md",
+      ".agents/skills/changelog-video/SKILL.md",
+      ".agents/skills/cut-the-curve/SKILL.md",
+      ".agents/skills/motion-doctrine/SKILL.md",
+      ".agents/skills/oversized-cursor/SKILL.md",
+      ".agents/skills/seam-craft/SKILL.md",
+      ".claude/skills/captions-overlay/SKILL.md",
+      ".claude/skills/changelog-video/SKILL.md",
+      ".claude/skills/cut-the-curve/SKILL.md",
+      ".claude/skills/motion-doctrine/SKILL.md",
+      ".claude/skills/oversized-cursor/SKILL.md",
+      ".claude/skills/seam-craft/SKILL.md",
+      "docs/skill.md",
+      "registry/blocks/canopy-part-title/SKILL.md",
+      "registry/blocks/code-slice-hero/SKILL.md",
+      "registry/blocks/cuboid-carousel/SKILL.md",
+      "registry/blocks/frost-sequence-camera-orbit/SKILL.md",
+      "registry/blocks/glass-shard-title/SKILL.md",
+      "registry/blocks/orbit-card/SKILL.md",
+      "registry/blocks/wireframe-portal-title/SKILL.md",
+      "scripts/fixtures/registry-pinned-command/SKILL.md",
+      "skills/community/agent-wrapped/SKILL.md",
+      "skills/figma/SKILL.md",
+      "skills/hyperframes-cli/SKILL.md",
+      "skills/hyperframes-registry/SKILL.md"
+    ]
+  }
+}
