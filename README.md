@@ -10,11 +10,15 @@ bundled resources.
 ## Layout
 
 ```
+agents/         one folder per agent, each with its own instructions
 cli-tools/      skills that drive command-line tools
 swm-model/      skills for SWM model work
 mcp-servers/    skills for Model Context Protocol servers
 3rd-party/      skills vendored from external sources
 ```
+
+`agents/` holds the actors; the remaining folders hold the skills those actors
+can load. See [`agents/README.md`](agents/README.md) for the agent layout.
 
 Each category holds one directory per skill:
 
