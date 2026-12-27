@@ -1,0 +1,23 @@
+{
+  "name": "anatomy",
+  "title": "anatomy",
+  "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
+  "repo": "https://github.com/wheresryan22/anatomy",
+  "site": "https://skills.wheresryan.sh/anatomy",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4090"
+    ],
+    "firstMentioned": "2026-10-14",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 33220,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-10-18T20:20:24Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

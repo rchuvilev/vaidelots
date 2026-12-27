@@ -1,0 +1,23 @@
+{
+  "name": "biome-plugin-no-type-assertion",
+  "title": "biome-plugin-no-type-assertion",
+  "description": "A biome plugin to prevent Typescript type assertions",
+  "repo": "https://github.com/albertodeago/biome-plugin-no-type-assertion",
+  "site": null,
+  "npm": "https://www.npmjs.com/package/biome-plugin-no-type-assertion",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2827"
+    ],
+    "firstMentioned": "2026-03-18",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 27,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-08-31T06:39:56Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

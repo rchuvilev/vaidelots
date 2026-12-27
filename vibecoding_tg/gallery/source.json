@@ -1,0 +1,23 @@
+{
+  "name": "gallery",
+  "title": "gallery",
+  "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
+  "repo": "https://github.com/google-ai-edge/gallery",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2929"
+    ],
+    "firstMentioned": "2026-04-05",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 25909,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-12-23T16:54:36Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

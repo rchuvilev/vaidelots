@@ -1,0 +1,23 @@
+{
+  "name": "codex-skills",
+  "title": "codex-skills",
+  "description": null,
+  "repo": "https://github.com/am-will/codex-skills",
+  "site": null,
+  "npm": "https://www.npmjs.com/package/@am-will/codexskills",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2510"
+    ],
+    "firstMentioned": "2026-01-23",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 1044,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-07-14T17:12:35Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

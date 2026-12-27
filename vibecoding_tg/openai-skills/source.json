@@ -1,0 +1,23 @@
+{
+  "name": "openai-skills",
+  "title": "skills",
+  "description": "Skills Catalog for Codex",
+  "repo": "https://github.com/openai/skills",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3672"
+    ],
+    "firstMentioned": "2026-08-12",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 30836,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-10-28T17:31:41Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

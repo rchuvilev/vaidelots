@@ -1,0 +1,23 @@
+{
+  "name": "book-to-skill",
+  "title": "book-to-skill",
+  "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+  "repo": "https://github.com/virgiliojr94/book-to-skill",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3101"
+    ],
+    "firstMentioned": "2026-05-06",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 41037,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-26T19:27:06Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

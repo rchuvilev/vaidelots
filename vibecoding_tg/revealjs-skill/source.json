@@ -1,0 +1,23 @@
+{
+  "name": "revealjs-skill",
+  "title": "revealjs-skill",
+  "description": "Coding agent skill for making reveal.js presentations",
+  "repo": "https://github.com/ryanbbrown/revealjs-skill",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2679"
+    ],
+    "firstMentioned": "2026-02-20",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 430,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-05-02T03:51:37Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

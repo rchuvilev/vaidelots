@@ -1,0 +1,24 @@
+{
+  "name": "dannymac180-skills",
+  "title": "skills",
+  "description": "AI agent skills created by me: Dan McAteer",
+  "repo": "https://github.com/DannyMac180/skills",
+  "site": "https://www.attentionheads.ai/s/agent-skills?utm_source=github&utm_medium=website&utm_campaign=skills-repo",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3227",
+      "https://t.me/vibecoding_tg/4105"
+    ],
+    "firstMentioned": "2026-05-30",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 1221,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-26T19:56:38Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "skill_seekers",
+  "title": "Skill_Seekers",
+  "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
+  "repo": "https://github.com/yusufkaraaslan/Skill_Seekers",
+  "site": "https://skillseekersweb.com/",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/1936"
+    ],
+    "firstMentioned": "2025-10-19",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 15560,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-16T19:51:05Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

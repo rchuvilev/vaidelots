@@ -1,0 +1,23 @@
+{
+  "name": "inference-optimisation-skill",
+  "title": "inference-optimisation-skill",
+  "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+  "repo": "https://github.com/sybil-solutions/inference-optimisation-skill",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4407"
+    ],
+    "firstMentioned": "2026-11-23",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 3874,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-04T23:01:33Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "research-sources",
+  "title": "research-sources",
+  "description": "Lets AI agents read what web search misses on X, Reddit and more",
+  "repo": "https://github.com/SamuelZ12/research-sources",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4464"
+    ],
+    "firstMentioned": "2026-11-28",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 815,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-27T03:21:14Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

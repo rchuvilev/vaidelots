@@ -1,0 +1,23 @@
+{
+  "name": "codex-bug-reproducer",
+  "title": "codex-bug-reproducer",
+  "description": "Consent-first Codex skill that reproduces bugs and proves fixes with red-to-green evidence",
+  "repo": "https://github.com/Kappaemme-git/codex-bug-reproducer",
+  "site": null,
+  "npm": "https://www.npmjs.com/package/codex-bug-reproducer",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3503"
+    ],
+    "firstMentioned": "2026-07-17",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 76,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-07-14T18:19:34Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

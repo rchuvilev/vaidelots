@@ -1,0 +1,23 @@
+{
+  "name": "liteparse_samples",
+  "title": "liteparse_samples",
+  "description": "Interactive samples/demos for LiteParse: a fast, local, model-free document parser",
+  "repo": "https://github.com/jerryjliu/liteparse_samples",
+  "site": "https://developers.llamaindex.ai/liteparse/",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2950"
+    ],
+    "firstMentioned": "2026-04-08",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 528,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-04-10T16:58:30Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

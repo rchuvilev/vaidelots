@@ -1,0 +1,23 @@
+{
+  "name": "waku-agent",
+  "title": "waku-agent",
+  "description": "Waku Agent is an open-source AI agent harness you own: loop, memory, evals, and an always-on layer (event inbox, timers, approvals, outbox), in code that stays readable.",
+  "repo": "https://github.com/ShenSeanChen/waku-agent",
+  "site": "https://waku.one/gh",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3598"
+    ],
+    "firstMentioned": "2026-07-31",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 2530,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-18T23:48:46Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "anthropics-skills",
+  "title": "skills",
+  "description": "Public repository for Agent Skills",
+  "repo": "https://github.com/anthropics/skills",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2877",
+      "https://t.me/vibecoding_tg/3173"
+    ],
+    "firstMentioned": "2026-03-30",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 212612,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-12-22T19:50:01Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

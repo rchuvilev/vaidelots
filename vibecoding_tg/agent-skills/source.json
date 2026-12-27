@@ -1,0 +1,24 @@
+{
+  "name": "agent-skills",
+  "title": "agent-skills",
+  "description": "Production-grade engineering skills for AI coding agents.",
+  "repo": "https://github.com/addyosmani/agent-skills",
+  "site": "https://skills.addy.ie",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3017",
+      "https://t.me/vibecoding_tg/3117"
+    ],
+    "firstMentioned": "2026-04-18",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 126915,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-23T22:32:00Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

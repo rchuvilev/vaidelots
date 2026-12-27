@@ -1,0 +1,23 @@
+{
+  "name": "threejs-skills",
+  "title": "threejs-skills",
+  "description": null,
+  "repo": "https://github.com/CloudAI-X/threejs-skills",
+  "site": "https://x.com/cloudxdev",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2490"
+    ],
+    "firstMentioned": "2026-01-21",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 5730,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-23T18:37:17Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

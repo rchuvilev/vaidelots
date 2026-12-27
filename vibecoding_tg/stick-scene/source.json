@@ -1,0 +1,23 @@
+{
+  "name": "stick-scene",
+  "title": "stick-scene",
+  "description": "Skill to draw stick figure animated visuals",
+  "repo": "https://github.com/nilbuild/stick-scene",
+  "site": "https://kamran.fyi/stick-scene",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4361"
+    ],
+    "firstMentioned": "2026-11-17",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 775,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-11-16T10:36:25Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

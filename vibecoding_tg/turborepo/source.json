@@ -1,0 +1,23 @@
+{
+  "name": "turborepo",
+  "title": "turborepo",
+  "description": "The build system for coding agents.",
+  "repo": "https://github.com/vercel/turborepo",
+  "site": "https://turborepo.dev",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4261"
+    ],
+    "firstMentioned": "2026-11-04",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 31542,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-27T07:27:37Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "motion-dev-animations-skill",
+  "title": "motion-dev-animations-skill",
+  "description": "Claude Code skill for Motion.dev -- 120fps web animations, spring physics, scroll effects, gesture interactions",
+  "repo": "https://github.com/199-biotechnologies/motion-dev-animations-skill",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4073"
+    ],
+    "firstMentioned": "2026-10-11",
+    "evidence": "url"
+  },
+  "repoMeta": {
+    "stars": 257,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-03-30T22:38:57Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

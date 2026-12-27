@@ -1,0 +1,26 @@
+{
+  "name": "skills",
+  "title": "skills",
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "repo": "https://github.com/mattpocock/skills",
+  "site": "https://aihero.dev/skills",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3157",
+      "https://t.me/vibecoding_tg/3404",
+      "https://t.me/vibecoding_tg/3413",
+      "https://t.me/vibecoding_tg/4043"
+    ],
+    "firstMentioned": "2026-05-18",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 358206,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-23T14:30:54Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "forma",
+  "title": "forma",
+  "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+  "repo": "https://github.com/wrong-nebula/sculta",
+  "site": null,
+  "npm": "https://www.npmjs.com/package/sculta-3d",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4554"
+    ],
+    "firstMentioned": "2026-12-04",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 39772,
+    "license": "GPL-3.0",
+    "archived": false,
+    "lastPush": "2026-12-25T08:10:52Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

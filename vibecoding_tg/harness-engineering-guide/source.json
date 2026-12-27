@@ -1,0 +1,23 @@
+{
+  "name": "harness-engineering-guide",
+  "title": "harness-engineering-guide",
+  "description": "🔧 The open guide to Harness Engineering — concepts, tutorials, papers, tools, and resources for building and managing AI agent runtimes.",
+  "repo": "https://github.com/nexu-io/harness-engineering-guide",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3392"
+    ],
+    "firstMentioned": "2026-06-29",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 738,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-23T12:48:52Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

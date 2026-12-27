@@ -1,0 +1,23 @@
+{
+  "name": "treg",
+  "title": "treg",
+  "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+  "repo": "https://github.com/superdesigndev/treg",
+  "site": "https://treg.to",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4411"
+    ],
+    "firstMentioned": "2026-11-23",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 11318,
+    "license": "NOASSERTION",
+    "archived": false,
+    "lastPush": "2026-12-27T07:29:04Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "claude-scientific-skills",
+  "title": "claude-scientific-skills",
+  "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+  "repo": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "site": "https://arxiv.org/abs/2609.00065",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2064"
+    ],
+    "firstMentioned": "2025-11-29",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 61858,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-21T09:16:34Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

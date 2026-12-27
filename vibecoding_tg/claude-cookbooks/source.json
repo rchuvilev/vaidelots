@@ -1,0 +1,25 @@
+{
+  "name": "claude-cookbooks",
+  "title": "claude-cookbooks",
+  "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
+  "repo": "https://github.com/anthropics/claude-cookbooks",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/1964",
+      "https://t.me/vibecoding_tg/3433",
+      "https://t.me/vibecoding_tg/3553"
+    ],
+    "firstMentioned": "2025-10-28",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 56862,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-22T18:36:35Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

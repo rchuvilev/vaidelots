@@ -1,0 +1,23 @@
+{
+  "name": "manim_skill",
+  "title": "manim_skill",
+  "description": "Agent skills for Manim to create 3Blue1Brown style animations.",
+  "repo": "https://github.com/adithya-s-k/manim_skill",
+  "site": "https://skills.sh/adithya-s-k/manim_skill",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2516"
+    ],
+    "firstMentioned": "2026-01-24",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 1477,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-01-23T16:30:42Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

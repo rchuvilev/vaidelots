@@ -1,0 +1,23 @@
+{
+  "name": "codex-mac-storage-cleanup",
+  "title": "codex-mac-storage-cleanup",
+  "description": null,
+  "repo": "https://github.com/Kappaemme-git/codex-mac-storage-cleanup",
+  "site": null,
+  "npm": "https://www.npmjs.com/package/codex-mac-storage-cleanup",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3575"
+    ],
+    "firstMentioned": "2026-07-25",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 56,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-05-26T15:33:32Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

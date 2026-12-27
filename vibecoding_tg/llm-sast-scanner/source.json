@@ -1,0 +1,23 @@
+{
+  "name": "llm-sast-scanner",
+  "title": "llm-sast-scanner",
+  "description": "A SAST skill that gives AI coding agents structured vulnerability detection across 34 vulnerability classes.",
+  "repo": "https://github.com/SunWeb3Sec/llm-sast-scanner",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2897"
+    ],
+    "firstMentioned": "2026-03-31",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 294,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-08-22T00:25:05Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "gitagent",
+  "title": "gitagent",
+  "description": "A universal git-native AI agent framework. Your agent lives inside a git repo — identity, rules, memory, tools, and skills are all version-controlled files.",
+  "repo": "https://github.com/open-gitagent/gitagent",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2839"
+    ],
+    "firstMentioned": "2026-03-20",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 767,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-11-08T16:10:24Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

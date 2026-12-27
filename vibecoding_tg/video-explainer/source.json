@@ -1,0 +1,23 @@
+{
+  "name": "video-explainer",
+  "title": "video-explainer",
+  "description": "Turn any topic, doc, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style",
+  "repo": "https://github.com/petergyang/video-explainer",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4453"
+    ],
+    "firstMentioned": "2026-11-26",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 979,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-25T23:47:45Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

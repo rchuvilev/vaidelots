@@ -1,0 +1,23 @@
+{
+  "name": "nothing-design-skill",
+  "title": "nothing-design-skill",
+  "description": "A Claude Code skill for generating UI in the Nothing design language. Monochrome, typographic, industrial.",
+  "repo": "https://github.com/dominikmartn/nothing-design-skill",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2999"
+    ],
+    "firstMentioned": "2026-04-15",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 2973,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-11-10T06:19:59Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

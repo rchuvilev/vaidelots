@@ -1,0 +1,23 @@
+{
+  "name": "academic-research-skills",
+  "title": "academic-research-skills",
+  "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
+  "repo": "https://github.com/Imbad0202/academic-research-skills",
+  "site": "https://buymeacoffee.com/crucify020v",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3192"
+    ],
+    "firstMentioned": "2026-05-24",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 61925,
+    "license": "NOASSERTION",
+    "archived": false,
+    "lastPush": "2026-12-26T12:09:42Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

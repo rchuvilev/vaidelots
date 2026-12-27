@@ -1,0 +1,23 @@
+{
+  "name": "effective-html",
+  "title": "effective-html",
+  "description": "Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams.",
+  "repo": "https://github.com/plannotator/effective-html",
+  "site": "https://plannotator.ai",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3309"
+    ],
+    "firstMentioned": "2026-06-13",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 4493,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-24T20:19:47Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

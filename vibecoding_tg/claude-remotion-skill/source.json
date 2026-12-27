@@ -1,0 +1,23 @@
+{
+  "name": "claude-remotion-skill",
+  "title": "claude-remotion-skill",
+  "description": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound design — from one prompt.",
+  "repo": "https://github.com/haidrrrry/claude-remotion-skill",
+  "site": "https://instagram.com/haidercodes",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4073"
+    ],
+    "firstMentioned": "2026-10-11",
+    "evidence": "url"
+  },
+  "repoMeta": {
+    "stars": 2022,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-24T22:01:11Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

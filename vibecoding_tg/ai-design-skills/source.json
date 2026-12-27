@@ -1,0 +1,23 @@
+{
+  "name": "ai-design-skills",
+  "title": "ai-design-skills",
+  "description": null,
+  "repo": "https://github.com/elayadesign/ai-design-skills",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4175"
+    ],
+    "firstMentioned": "2026-10-26",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 17978,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-11-01T23:24:10Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

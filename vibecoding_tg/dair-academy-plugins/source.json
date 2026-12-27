@@ -1,0 +1,24 @@
+{
+  "name": "dair-academy-plugins",
+  "title": "dair-academy-plugins",
+  "description": "DAIR.AI Academy Plugins",
+  "repo": "https://github.com/dair-ai/dair-academy-plugins",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3203",
+      "https://t.me/vibecoding_tg/3539"
+    ],
+    "firstMentioned": "2026-05-26",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 624,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-07-21T22:42:21Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

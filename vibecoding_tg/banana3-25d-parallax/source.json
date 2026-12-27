@@ -1,0 +1,23 @@
+{
+  "name": "banana3-25d-parallax",
+  "title": "banana3-25d-parallax",
+  "description": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
+  "repo": "https://github.com/maobao-ai/banana3-25d-parallax",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4621"
+    ],
+    "firstMentioned": "2026-12-10",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 1416,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-15T15:16:31Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

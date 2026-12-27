@@ -1,0 +1,23 @@
+{
+  "name": "agentphone-ai-skills",
+  "title": "skills",
+  "description": "AgentPhone plugin for Claude Code — phone calls, SMS, and voice for AI agents",
+  "repo": "https://github.com/AgentPhone-AI/skills",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4722"
+    ],
+    "firstMentioned": "2026-12-20",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 1196,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-11-13T23:11:42Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

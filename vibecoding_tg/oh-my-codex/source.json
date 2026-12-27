@@ -1,0 +1,23 @@
+{
+  "name": "oh-my-codex",
+  "title": "oh-my-codex",
+  "description": "OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more.",
+  "repo": "https://github.com/Yeachan-Heo/oh-my-codex",
+  "site": "https://oh-my-codex.dev",
+  "npm": "https://www.npmjs.com/package/oh-my-codex",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3055"
+    ],
+    "firstMentioned": "2026-04-24",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 33990,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-27T07:25:49Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

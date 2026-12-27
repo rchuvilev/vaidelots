@@ -1,0 +1,23 @@
+{
+  "name": "prompt-master",
+  "title": "prompt-master",
+  "description": "A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention",
+  "repo": "https://github.com/nidhinjs/prompt-master",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2869"
+    ],
+    "firstMentioned": "2026-03-28",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 17484,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-11T06:36:37Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

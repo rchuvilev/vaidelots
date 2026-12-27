@@ -1,0 +1,23 @@
+{
+  "name": "memento-skills",
+  "title": "Memento-Skills",
+  "description": "Memento-Skills: Let Agents Design Agents",
+  "repo": "https://github.com/Memento-Teams/Memento-Skills",
+  "site": "https://arxiv.org/abs/2603.18743",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2864"
+    ],
+    "firstMentioned": "2026-03-26",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 1597,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-12-19T08:41:49Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

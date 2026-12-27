@@ -1,0 +1,26 @@
+{
+  "name": "claude-plugins-official",
+  "title": "claude-plugins-official",
+  "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+  "repo": "https://github.com/anthropics/claude-plugins-official",
+  "site": "https://code.claude.com/docs/en/plugins",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2390",
+      "https://t.me/vibecoding_tg/2564",
+      "https://t.me/vibecoding_tg/2836",
+      "https://t.me/vibecoding_tg/4085"
+    ],
+    "firstMentioned": "2026-01-09",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 50706,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-12-25T18:39:54Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "google-skills",
+  "title": "skills",
+  "description": "Agent Skills for Google products and technologies",
+  "repo": "https://github.com/google/skills",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4470"
+    ],
+    "firstMentioned": "2026-11-28",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 27752,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-12-27T06:04:30Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

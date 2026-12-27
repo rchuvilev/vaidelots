@@ -1,0 +1,23 @@
+{
+  "name": "codex-complexity-optimizer",
+  "title": "codex-complexity-optimizer",
+  "description": "Codex skill for safe codebase complexity analysis and performance optimization reports",
+  "repo": "https://github.com/Kappaemme-git/codex-complexity-optimizer",
+  "site": null,
+  "npm": "https://www.npmjs.com/package/codex-complexity-optimizer",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3156"
+    ],
+    "firstMentioned": "2026-05-17",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 909,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-05-15T13:33:31Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

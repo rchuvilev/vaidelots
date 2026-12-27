@@ -1,0 +1,23 @@
+{
+  "name": "hyperbrowser-app-examples",
+  "title": "hyperbrowser-app-examples",
+  "description": "This repo contains fully functional Hyperbrowser powered web apps",
+  "repo": "https://github.com/hyperbrowserai/hyperbrowser-app-examples",
+  "site": "https://hyperbrowser.ai",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2566"
+    ],
+    "firstMentioned": "2026-02-01",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 1954,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-12-01T19:33:12Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

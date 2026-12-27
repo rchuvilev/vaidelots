@@ -1,0 +1,23 @@
+{
+  "name": "drawio-mcp",
+  "title": "drawio-mcp",
+  "description": null,
+  "repo": "https://github.com/jgraph/drawio-mcp",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2712"
+    ],
+    "firstMentioned": "2026-02-24",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 6038,
+    "license": "AGPL-3.0",
+    "archived": false,
+    "lastPush": "2026-12-26T12:26:16Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

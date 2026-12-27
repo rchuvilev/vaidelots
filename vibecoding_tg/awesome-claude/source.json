@@ -1,0 +1,23 @@
+{
+  "name": "awesome-claude",
+  "title": "awesome-claude",
+  "description": "A curated list of awesome things related to Anthropic Claude",
+  "repo": "https://github.com/webfuse-com/awesome-claude",
+  "site": "https://awesomeclaude.ai",
+  "npm": "https://www.npmjs.com/package/awesome-claude",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2215"
+    ],
+    "firstMentioned": "2025-12-18",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 1767,
+    "license": "CC0-1.0",
+    "archived": false,
+    "lastPush": "2026-11-27T10:10:57Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

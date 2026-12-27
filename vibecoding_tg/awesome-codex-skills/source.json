@@ -1,0 +1,23 @@
+{
+  "name": "awesome-codex-skills",
+  "title": "awesome-codex-skills",
+  "description": "A curated list of practical Codex skills for automating workflows across the Codex CLI and API.",
+  "repo": "https://github.com/composio-community/awesome-codex-skills",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3054"
+    ],
+    "firstMentioned": "2026-04-24",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 17682,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-07-26T01:14:54Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

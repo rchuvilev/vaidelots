@@ -1,0 +1,23 @@
+{
+  "name": "ghostty",
+  "title": "ghostty",
+  "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
+  "repo": "https://github.com/ghostty-org/ghostty",
+  "site": "https://ghostty.org",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4261"
+    ],
+    "firstMentioned": "2026-11-04",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 65495,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-27T01:12:09Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

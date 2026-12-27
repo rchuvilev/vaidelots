@@ -1,0 +1,23 @@
+{
+  "name": "cloudflare-skills",
+  "title": "skills",
+  "description": "Skills for teaching agents how to build on Cloudflare.",
+  "repo": "https://github.com/cloudflare/skills",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3574"
+    ],
+    "firstMentioned": "2026-07-25",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 3793,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-12-17T18:34:58Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

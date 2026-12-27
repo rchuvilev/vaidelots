@@ -1,0 +1,23 @@
+{
+  "name": "lottie",
+  "title": "lottie",
+  "description": "Generate production-ready Lottie animations with Claude Code or Codex",
+  "repo": "https://github.com/diffusionstudio/lottie",
+  "site": "https://diffusion.studio",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3313"
+    ],
+    "firstMentioned": "2026-06-14",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 5944,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-07-25T07:22:58Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

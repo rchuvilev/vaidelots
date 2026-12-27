@@ -1,0 +1,23 @@
+{
+  "name": "webwright",
+  "title": "Webwright",
+  "description": "A simple SWE-style browser+desktop agent framework that achieves SOTA results on long-horizon CUA tasks",
+  "repo": "https://github.com/microsoft/CUAWright",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3208"
+    ],
+    "firstMentioned": "2026-05-27",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 6136,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-10-27T03:03:47Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "agent-skills-for-context-engineering",
+  "title": "Agent-Skills-for-Context-Engineering",
+  "description": "A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management.",
+  "repo": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2789"
+    ],
+    "firstMentioned": "2026-03-09",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 18584,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-24T05:35:55Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

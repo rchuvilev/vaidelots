@@ -1,0 +1,23 @@
+{
+  "name": "marketingskills",
+  "title": "marketingskills",
+  "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+  "repo": "https://github.com/coreyhaines31/marketingskills",
+  "site": "https://marketing-skills.com",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2491"
+    ],
+    "firstMentioned": "2026-01-21",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 68706,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-25T20:59:32Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

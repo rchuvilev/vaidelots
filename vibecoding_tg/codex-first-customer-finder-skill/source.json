@@ -1,0 +1,23 @@
+{
+  "name": "codex-first-customer-finder-skill",
+  "title": "codex-first-customer-finder-skill",
+  "description": "A Codex skill that finds evidence-backed potential first customers from recent public signals.",
+  "repo": "https://github.com/Kappaemme-git/codex-first-customer-finder-skill",
+  "site": null,
+  "npm": "https://www.npmjs.com/package/codex-first-customer-finder-skill",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3478"
+    ],
+    "firstMentioned": "2026-07-14",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 1501,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-15T11:15:07Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

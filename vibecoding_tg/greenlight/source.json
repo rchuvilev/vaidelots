@@ -1,0 +1,23 @@
+{
+  "name": "greenlight",
+  "title": "greenlight",
+  "description": "Pre-submission compliance scanner for the Apple App Store and Google Play. Scans code, privacy manifests, Android manifests, and IPA/APK/AAB binaries against the review guidelines. Offline, no account.",
+  "repo": "https://github.com/RevylAI/greenlight",
+  "site": "https://revyl.com",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2635"
+    ],
+    "firstMentioned": "2026-02-12",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 2520,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-08-05T21:40:07Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

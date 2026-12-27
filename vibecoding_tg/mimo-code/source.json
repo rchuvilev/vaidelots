@@ -1,0 +1,23 @@
+{
+  "name": "mimo-code",
+  "title": "MiMo-Code",
+  "description": "MiMo Code: Where Models and Agents Co-Evolve",
+  "repo": "https://github.com/XiaomiMiMo/MiMo-Code",
+  "site": "https://mimo.xiaomi.com/mimocode",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3315"
+    ],
+    "firstMentioned": "2026-06-15",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 13801,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-27T02:29:11Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

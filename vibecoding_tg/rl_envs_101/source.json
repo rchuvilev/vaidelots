@@ -1,0 +1,23 @@
+{
+  "name": "rl_envs_101",
+  "title": "RL_Envs_101",
+  "description": "FineEnvs — RL Environments 101: building and scaling RL environments in the age of LLMs",
+  "repo": "https://github.com/adithya-s-k/FineEnvs",
+  "site": "https://huggingface.co/FineEnvs",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3138"
+    ],
+    "firstMentioned": "2026-05-13",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 673,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-12-22T18:02:16Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

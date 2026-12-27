@@ -1,0 +1,23 @@
+{
+  "name": "security-audit-skill",
+  "title": "security-audit-skill",
+  "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+  "repo": "https://github.com/cloudflare/security-audit-skill",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3881"
+    ],
+    "firstMentioned": "2026-09-17",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 90445,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-17T12:50:39Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

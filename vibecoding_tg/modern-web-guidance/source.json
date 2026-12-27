@@ -1,0 +1,23 @@
+{
+  "name": "modern-web-guidance",
+  "title": "modern-web-guidance",
+  "description": "Keep your coding agent up to date with the latest web best practices",
+  "repo": "https://github.com/GoogleChrome/modern-web-guidance",
+  "site": "https://goo.gle/modern-web-guidance",
+  "npm": "https://www.npmjs.com/package/modern-web-guidance",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4321"
+    ],
+    "firstMentioned": "2026-11-12",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 31846,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-12-14T14:55:30Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

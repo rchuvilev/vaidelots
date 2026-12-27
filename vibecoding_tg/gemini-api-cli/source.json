@@ -1,0 +1,23 @@
+{
+  "name": "gemini-api-cli",
+  "title": "gemini-api-cli",
+  "description": "An (experimental) CLI for the Gemini API",
+  "repo": "https://github.com/google-gemini/gemini-api-cli",
+  "site": "https://ai.google.dev/gemini-api/docs",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4418"
+    ],
+    "firstMentioned": "2026-11-24",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 5904,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-12-23T20:38:21Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

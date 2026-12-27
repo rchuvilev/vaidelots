@@ -1,0 +1,23 @@
+{
+  "name": "waza",
+  "title": "waza",
+  "description": "CLI for testing and evaluating AI agent workflows, custom agents, and skills with repeatable scenarios, graders, evidence, and CI integration.",
+  "repo": "https://github.com/microsoft/waza",
+  "site": "https://microsoft.github.io/waza/",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3121"
+    ],
+    "firstMentioned": "2026-05-09",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 1567,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-26T04:32:41Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

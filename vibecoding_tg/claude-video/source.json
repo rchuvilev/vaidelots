@@ -1,0 +1,23 @@
+{
+  "name": "claude-video",
+  "title": "claude-video",
+  "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
+  "repo": "https://github.com/bradautomates/claude-video",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3581"
+    ],
+    "firstMentioned": "2026-07-26",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 24493,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-09-25T01:25:54Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

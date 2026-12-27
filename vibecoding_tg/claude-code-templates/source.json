@@ -1,0 +1,26 @@
+{
+  "name": "claude-code-templates",
+  "title": "claude-code-templates",
+  "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
+  "repo": "https://github.com/davila7/claude-code-templates",
+  "site": "https://www.aitmpl.com",
+  "npm": "https://www.npmjs.com/package/claude-code-templates",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/1698",
+      "https://t.me/vibecoding_tg/2351",
+      "https://t.me/vibecoding_tg/3065",
+      "https://t.me/vibecoding_tg/3200"
+    ],
+    "firstMentioned": "2025-07-25",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 35255,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-27T05:05:14Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "andrej-karpathy-skills",
+  "title": "andrej-karpathy-skills",
+  "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+  "repo": "https://github.com/multica-ai/andrej-karpathy-skills",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2984",
+      "https://t.me/vibecoding_tg/3017"
+    ],
+    "firstMentioned": "2026-04-13",
+    "evidence": "url"
+  },
+  "repoMeta": {
+    "stars": 243360,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-04-20T10:05:04Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

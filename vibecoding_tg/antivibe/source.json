@@ -1,0 +1,23 @@
+{
+  "name": "antivibe",
+  "title": "antivibe",
+  "description": "Learn what AI writes, not just accept it. A Claude Code skill that turns AI-generated code into educational deep dives.",
+  "repo": "https://github.com/mohi-devhub/antivibe",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3615"
+    ],
+    "firstMentioned": "2026-08-02",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 1147,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-07-31T10:26:47Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

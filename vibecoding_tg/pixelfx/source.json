@@ -1,0 +1,23 @@
+{
+  "name": "pixelfx",
+  "title": "pixelfx",
+  "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+  "repo": "https://github.com/patch-gg/pixelfx",
+  "site": "https://patch-gg.github.io/pixelfx/",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4219"
+    ],
+    "firstMentioned": "2026-10-31",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 14256,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-11-13T08:43:39Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

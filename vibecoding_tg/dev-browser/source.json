@@ -1,0 +1,24 @@
+{
+  "name": "dev-browser",
+  "title": "dev-browser",
+  "description": "A Claude Skill to give your agent the ability to use a web browser",
+  "repo": "https://github.com/SawyerHood/dev-browser",
+  "site": null,
+  "npm": "https://www.npmjs.com/package/dev-browser",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2148",
+      "https://t.me/vibecoding_tg/2322"
+    ],
+    "firstMentioned": "2025-12-11",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 6794,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-11-03T21:31:14Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "harness2",
+  "title": "harness2",
+  "description": null,
+  "repo": "https://github.com/google-research/harness2",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4128"
+    ],
+    "firstMentioned": "2026-10-18",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 33632,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-11-02T02:17:27Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "agent-toolkit-for-aws",
+  "title": "agent-toolkit-for-aws",
+  "description": "Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS",
+  "repo": "https://github.com/aws/agent-toolkit-for-aws",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3108"
+    ],
+    "firstMentioned": "2026-05-07",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 3872,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-12-25T19:50:35Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

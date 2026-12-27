@@ -1,0 +1,23 @@
+{
+  "name": "code-review-expert",
+  "title": "code-review-expert",
+  "description": "Expert code review skill: SOLID, security, performance, error handling, boundary conditions",
+  "repo": "https://github.com/sanyuan0704/sanyuan-skills",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2593"
+    ],
+    "firstMentioned": "2026-02-05",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 4018,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-05-11T07:21:45Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

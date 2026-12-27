@@ -1,0 +1,23 @@
+{
+  "name": "next-skills",
+  "title": "next-skills",
+  "description": null,
+  "repo": "https://github.com/vercel-labs/next-skills",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2537"
+    ],
+    "firstMentioned": "2026-01-27",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 998,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-09-16T20:32:01Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

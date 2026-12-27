@@ -1,0 +1,24 @@
+{
+  "name": "everything-claude-code",
+  "title": "everything-claude-code",
+  "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+  "repo": "https://github.com/affaan-m/ECC",
+  "site": "https://ecc.tools",
+  "npm": "https://www.npmjs.com/package/ecc-universal",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2522",
+      "https://t.me/vibecoding_tg/2852"
+    ],
+    "firstMentioned": "2026-01-25",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 329913,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-23T12:51:01Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

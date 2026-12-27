@@ -1,0 +1,23 @@
+{
+  "name": "single-agent-loop-kit",
+  "title": "single-agent-loop-kit",
+  "description": null,
+  "repo": "https://github.com/anthropics/single-agent-loop-kit",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4164"
+    ],
+    "firstMentioned": "2026-10-24",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 669,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-10-21T13:14:57Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

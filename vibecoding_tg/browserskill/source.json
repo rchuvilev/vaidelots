@@ -1,0 +1,23 @@
+{
+  "name": "browserskill",
+  "title": "BrowserSkill",
+  "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
+  "repo": "https://github.com/Tencent/BrowserSkill",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3873"
+    ],
+    "firstMentioned": "2026-09-16",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 11248,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-24T12:39:32Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

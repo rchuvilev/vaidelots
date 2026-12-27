@@ -1,0 +1,23 @@
+{
+  "name": "cline",
+  "title": "cline",
+  "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+  "repo": "https://github.com/cline/cline",
+  "site": "https://cline.bot",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3860"
+    ],
+    "firstMentioned": "2026-09-15",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 72383,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-12-23T21:24:18Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "skills-best-practices",
+  "title": "skills-best-practices",
+  "description": "Write professional-grade skills for agents, validate them using LLMs, and maintain a lean context window.",
+  "repo": "https://github.com/mgechev/skills-best-practices",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2725"
+    ],
+    "firstMentioned": "2026-02-26",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 2336,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-07-27T16:27:51Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "ui-ux-pro-max-skill",
+  "title": "ui-ux-pro-max-skill",
+  "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+  "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "site": "https://www.uupm.cc/",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2472",
+      "https://t.me/vibecoding_tg/2852"
+    ],
+    "firstMentioned": "2026-01-19",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 173337,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-27T07:07:35Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

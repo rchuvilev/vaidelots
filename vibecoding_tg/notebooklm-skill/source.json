@@ -1,0 +1,23 @@
+{
+  "name": "notebooklm-skill",
+  "title": "notebooklm-skill",
+  "description": "Use this skill to enable Claude Code to communicate directly with your Google NotebookLM notebooks. Query your uploaded documents and get source-grounded, citation-backed answers from Gemini. Features browser automation, library management, persistent authentication, and answers exclusively from your own knowledge base.",
+  "repo": "https://github.com/PleasePrompto/notebooklm-skill",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2572"
+    ],
+    "firstMentioned": "2026-02-02",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 7812,
+    "license": "MIT",
+    "archived": true,
+    "lastPush": "2026-09-10T07:43:47Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

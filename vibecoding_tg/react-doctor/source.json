@@ -1,0 +1,23 @@
+{
+  "name": "react-doctor",
+  "title": "react-doctor",
+  "description": "Your agent writes bad React. This catches it",
+  "repo": "https://github.com/millionco/react-doctor",
+  "site": "https://react.doctor",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2669"
+    ],
+    "firstMentioned": "2026-02-18",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 15378,
+    "license": "NOASSERTION",
+    "archived": false,
+    "lastPush": "2026-12-21T16:28:39Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

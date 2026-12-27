@@ -1,0 +1,23 @@
+{
+  "name": "beautify-github-readme",
+  "title": "beautify-github-readme",
+  "description": "README design skill for Claude Code & Codex. 帮你把 GitHub README 做得好看又好懂。",
+  "repo": "https://github.com/oil-oil/beautify-github-readme",
+  "site": "https://www.oiloil.org",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3556"
+    ],
+    "firstMentioned": "2026-07-23",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 2124,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-17T14:49:57Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

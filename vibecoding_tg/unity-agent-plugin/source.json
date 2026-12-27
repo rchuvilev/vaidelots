@@ -1,0 +1,23 @@
+{
+  "name": "unity-agent-plugin",
+  "title": "unity-agent-plugin",
+  "description": "Unity plugin for third-party agent platforms",
+  "repo": "https://github.com/Unity-Technologies/unity-agent-plugin",
+  "site": "https://docs.unity.com/en-us/ai/unity-plugin/about-unity-plugin",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3836"
+    ],
+    "firstMentioned": "2026-09-10",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 769,
+    "license": "NOASSERTION",
+    "archived": false,
+    "lastPush": "2026-12-19T16:36:37Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

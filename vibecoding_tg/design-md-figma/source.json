@@ -1,0 +1,23 @@
+{
+  "name": "design-md-figma",
+  "title": "design-md-figma",
+  "description": "Figma plugin that extracts local style guidelines and generates DESIGN.md and SKILL.md files for AI tools such as Claude Code, Codex, Cursor, and other AI tools",
+  "repo": "https://github.com/bergside/design-md-figma",
+  "site": "https://www.figma.com/community/plugin/1612814320994608244/design-md-skills",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3072"
+    ],
+    "firstMentioned": "2026-04-28",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 163,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-05-25T18:28:41Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

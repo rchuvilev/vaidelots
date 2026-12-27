@@ -1,0 +1,24 @@
+{
+  "name": "examples",
+  "title": "examples",
+  "description": "Examples for using Hyperbrowser",
+  "repo": "https://github.com/hyperbrowserai/examples",
+  "site": "https://www.hyperbrowser.ai/",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/1898",
+      "https://t.me/vibecoding_tg/3297"
+    ],
+    "firstMentioned": "2025-10-09",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 241,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-11-30T22:01:57Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

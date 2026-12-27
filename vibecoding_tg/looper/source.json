@@ -1,0 +1,23 @@
+{
+  "name": "looper",
+  "title": "looper",
+  "description": "Design visual, review-gated agent loops for Claude Code before you run them.",
+  "repo": "https://github.com/ksimback/looper",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3364"
+    ],
+    "firstMentioned": "2026-06-25",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 722,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-08-09T16:36:06Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

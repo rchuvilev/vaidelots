@@ -1,0 +1,23 @@
+{
+  "name": "visual-explainer",
+  "title": "visual-explainer",
+  "description": "Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps",
+  "repo": "https://github.com/nicobailon/visual-explainer",
+  "site": null,
+  "npm": "https://www.npmjs.com/package/visual-explainer",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2662"
+    ],
+    "firstMentioned": "2026-02-17",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 11947,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-11-25T23:24:41Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

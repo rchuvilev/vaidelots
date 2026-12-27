@@ -1,0 +1,23 @@
+{
+  "name": "awesome-clawdbot-skills",
+  "title": "awesome-clawdbot-skills",
+  "description": "A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞",
+  "repo": "https://github.com/VoltAgent/awesome-openclaw-skills",
+  "site": "https://clawskills.sh/",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2525"
+    ],
+    "firstMentioned": "2026-01-26",
+    "evidence": "url"
+  },
+  "repoMeta": {
+    "stars": 54480,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-21T13:53:53Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

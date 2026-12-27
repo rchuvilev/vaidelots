@@ -1,0 +1,23 @@
+{
+  "name": "awesome-gamedev-agent-skills",
+  "title": "awesome-gamedev-agent-skills",
+  "description": "Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.",
+  "repo": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+  "site": "https://gamedev-skills.github.io/awesome-gamedev-agent-skills/",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4166"
+    ],
+    "firstMentioned": "2026-10-24",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 18454,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-12-20T21:23:22Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

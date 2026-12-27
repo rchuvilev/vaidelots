@@ -1,0 +1,23 @@
+{
+  "name": "semtools",
+  "title": "semtools",
+  "description": "Semantic search and document parsing tools for the command line",
+  "repo": "https://github.com/run-llama/semtools",
+  "site": null,
+  "npm": "https://www.npmjs.com/package/@llamaindex/semtools",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/1939"
+    ],
+    "firstMentioned": "2025-10-20",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 1896,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-25T22:49:44Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

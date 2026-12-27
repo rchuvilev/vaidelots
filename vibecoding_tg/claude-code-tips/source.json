@@ -1,0 +1,24 @@
+{
+  "name": "claude-code-tips",
+  "title": "claude-code-tips",
+  "description": "45+ tips for getting the most out of Claude Code, from basics to advanced - includes a custom status line script and Claude Code running itself in a container. Also includes the dx plugin: skills for everyday dev workflows.",
+  "repo": "https://github.com/ykdojo/claude-code-tips",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2818",
+      "https://t.me/vibecoding_tg/3693"
+    ],
+    "firstMentioned": "2026-03-16",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 10468,
+    "license": "NOASSERTION",
+    "archived": false,
+    "lastPush": "2026-09-25T03:50:54Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "awesome-hermes-skills",
+  "title": "awesome-hermes-skills",
+  "description": "Hermes Agent skills and plugins: 350+ tools, memory providers, and guides for Nous Research's agent.",
+  "repo": "https://github.com/ZeroPointRepo/awesome-hermes-skills",
+  "site": "https://transcriptapi.com",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3508"
+    ],
+    "firstMentioned": "2026-07-17",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 744,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-21T07:16:05Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

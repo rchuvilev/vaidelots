@@ -1,0 +1,23 @@
+{
+  "name": "stop-slop",
+  "title": "stop-slop",
+  "description": "A skill file for removing AI tells from prose",
+  "repo": "https://github.com/hardikpandya/stop-slop",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2419"
+    ],
+    "firstMentioned": "2026-01-12",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 19853,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-03-17T18:50:39Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

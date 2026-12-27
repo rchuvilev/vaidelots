@@ -1,0 +1,23 @@
+{
+  "name": "debug-agent",
+  "title": "debug-agent",
+  "description": "Debugging skill for AI agents",
+  "repo": "https://github.com/millionco/debug-agent",
+  "site": "https://debug-agent.com",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2970"
+    ],
+    "firstMentioned": "2026-04-11",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 386,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-05-25T04:36:47Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "openminis",
+  "title": "OpenMinis",
+  "description": "OpenMinis — The AI Agent app across platforms. Fully free and open source.",
+  "repo": "https://github.com/OpenMinis/OpenMinis",
+  "site": "https://openminis.app",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3585"
+    ],
+    "firstMentioned": "2026-07-27",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 6859,
+    "license": "GPL-3.0",
+    "archived": false,
+    "lastPush": "2026-12-24T16:53:40Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

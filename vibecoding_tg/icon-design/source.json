@@ -1,0 +1,23 @@
+{
+  "name": "icon-design",
+  "title": "icon-design",
+  "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+  "repo": "https://github.com/Jaksenc/icon-design",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4627"
+    ],
+    "firstMentioned": "2026-12-11",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 1158,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-09T23:07:57Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "claude-code-essentials",
+  "title": "claude-code-essentials",
+  "description": null,
+  "repo": "https://github.com/nityeshaga/claude-code-essentials",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2277"
+    ],
+    "firstMentioned": "2025-12-24",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 60,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-11-16T11:43:18Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

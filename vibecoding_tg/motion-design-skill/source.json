@@ -1,0 +1,23 @@
+{
+  "name": "motion-design-skill",
+  "title": "motion-design-skill",
+  "description": "Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI",
+  "repo": "https://github.com/LottieFiles/motion-design-skill",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4073"
+    ],
+    "firstMentioned": "2026-10-11",
+    "evidence": "url"
+  },
+  "repoMeta": {
+    "stars": 5133,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-11-23T05:09:46Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

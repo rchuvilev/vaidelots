@@ -1,0 +1,23 @@
+{
+  "name": "supabase-agent-skills",
+  "title": "agent-skills",
+  "description": "Agent Skills to help developers using AI agents with Supabase",
+  "repo": "https://github.com/supabase/agent-skills",
+  "site": "https://supabase.com/docs/guides/getting-started/ai-skills",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2498"
+    ],
+    "firstMentioned": "2026-01-23",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 3296,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-17T16:52:45Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "mengto-skills",
+  "title": "Skills",
+  "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+  "repo": "https://github.com/MengTo/Skills",
+  "site": "https://designcode.io",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3580"
+    ],
+    "firstMentioned": "2026-07-26",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 14248,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-21T09:29:42Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

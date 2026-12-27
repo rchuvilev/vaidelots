@@ -1,0 +1,23 @@
+{
+  "name": "acontext",
+  "title": "Acontext",
+  "description": "Agent Skills as a Memory Layer",
+  "repo": "https://github.com/memodb-io/Acontext",
+  "site": "https://acontext.io",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2604"
+    ],
+    "firstMentioned": "2026-02-06",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 3692,
+    "license": "Apache-2.0",
+    "archived": true,
+    "lastPush": "2026-10-24T15:23:36Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

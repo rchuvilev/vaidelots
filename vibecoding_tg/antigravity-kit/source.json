@@ -1,0 +1,23 @@
+{
+  "name": "antigravity-kit",
+  "title": "antigravity-kit",
+  "description": null,
+  "repo": "https://github.com/vudovn/ag-kit",
+  "site": "https://ag-kit.unikorn.vn",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2462"
+    ],
+    "firstMentioned": "2026-01-18",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 8263,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-10-18T11:52:56Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "apify-agent-skills",
+  "title": "agent-skills",
+  "description": "Collection of Apify agent skills",
+  "repo": "https://github.com/apify/agent-skills",
+  "site": "https://skills.sh/apify/agent-skills",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2767"
+    ],
+    "firstMentioned": "2026-03-05",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 2557,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-12-10T12:06:33Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

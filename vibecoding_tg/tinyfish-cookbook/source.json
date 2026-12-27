@@ -1,0 +1,23 @@
+{
+  "name": "tinyfish-cookbook",
+  "title": "tinyfish-cookbook",
+  "description": "A collection of sample apps and recipes built with the TinyFish web agent. Open-source examples for you to learn & build!",
+  "repo": "https://github.com/tinyfish-io/tinyfish-cookbook",
+  "site": "https://tinyfish.ai",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2594"
+    ],
+    "firstMentioned": "2026-02-05",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 2375,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-22T15:23:35Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "agent-browser",
+  "title": "agent-browser",
+  "description": "Browser automation CLI for AI agents",
+  "repo": "https://github.com/vercel-labs/agent-browser",
+  "site": "https://agent-browser.dev",
+  "npm": "https://www.npmjs.com/package/agent-browser",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2481"
+    ],
+    "firstMentioned": "2026-01-20",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 56891,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-12-26T11:19:31Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "skillkit",
+  "title": "skillkit",
+  "description": "Supercharge AI coding agents with portable skills. Install, translate & share skills across Claude Code, Cursor, Codex, Copilot & 40 more",
+  "repo": "https://github.com/rohitg00/skillkit",
+  "site": "https://skillkit.sh",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2612"
+    ],
+    "firstMentioned": "2026-02-08",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 1603,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-06-02T09:43:09Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

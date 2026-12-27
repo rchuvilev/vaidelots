@@ -1,0 +1,23 @@
+{
+  "name": "mcpfs",
+  "title": "mcpfs",
+  "description": "MCP Filesystem Tools",
+  "repo": "https://github.com/openai/mcpfs",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4570"
+    ],
+    "firstMentioned": "2026-12-05",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 4275,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-12-01T22:52:24Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "obsidian-claude-pkm",
+  "title": "obsidian-claude-pkm",
+  "description": "A complete starter kit for an Obsidian + Claude Code personal knowledge management system.",
+  "repo": "https://github.com/ballred/obsidian-claude-pkm",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2283"
+    ],
+    "firstMentioned": "2025-12-25",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 1913,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-02-18T02:01:08Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

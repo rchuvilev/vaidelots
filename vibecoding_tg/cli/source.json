@@ -1,0 +1,23 @@
+{
+  "name": "cli",
+  "title": "cli",
+  "description": " Community CLI for Google Workspace APIs.",
+  "repo": "https://github.com/googleworkspace/cli",
+  "site": "https://developers.google.com/workspace/guides/workspace-cli",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2764"
+    ],
+    "firstMentioned": "2026-03-05",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 32942,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-12-15T16:08:39Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

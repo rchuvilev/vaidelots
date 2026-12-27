@@ -1,0 +1,23 @@
+{
+  "name": "skill.color-expert",
+  "title": "skill.color-expert",
+  "description": "Agent skill for color science expertise. Many references covering color spaces, accessibility (APCA, WCAG), palette   generation, pigment mixing, and historical color theory. Works with Claude Code, Codex, Cursor, Copilot & others.",
+  "repo": "https://github.com/meodai/skill.color-expert",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2847"
+    ],
+    "firstMentioned": "2026-03-23",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 721,
+    "license": "CC-BY-4.0",
+    "archived": false,
+    "lastPush": "2026-10-21T11:48:29Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "gsap-skills",
+  "title": "gsap-skills",
+  "description": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.",
+  "repo": "https://github.com/greensock/gsap-skills",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4073"
+    ],
+    "firstMentioned": "2026-10-11",
+    "evidence": "url"
+  },
+  "repoMeta": {
+    "stars": 20530,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-07-29T17:36:08Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

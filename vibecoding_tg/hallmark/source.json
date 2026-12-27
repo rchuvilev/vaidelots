@@ -1,0 +1,23 @@
+{
+  "name": "hallmark",
+  "title": "hallmark",
+  "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+  "repo": "https://github.com/Nutlope/hallmark",
+  "site": "https://www.usehallmark.com/",
+  "npm": "https://www.npmjs.com/package/hallmark",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3171"
+    ],
+    "firstMentioned": "2026-05-20",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 72995,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-11-11T11:56:16Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

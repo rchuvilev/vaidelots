@@ -1,0 +1,23 @@
+{
+  "name": "agent_skills",
+  "title": "agent_skills",
+  "description": "Agent skills",
+  "repo": "https://github.com/janestreet/agent_skills",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4523"
+    ],
+    "firstMentioned": "2026-12-02",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 21769,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-11-30T15:10:47Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

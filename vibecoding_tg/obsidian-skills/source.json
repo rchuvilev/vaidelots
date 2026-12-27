@@ -1,0 +1,23 @@
+{
+  "name": "obsidian-skills",
+  "title": "obsidian-skills",
+  "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+  "repo": "https://github.com/obsidianmd/obsidian-skills",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2852"
+    ],
+    "firstMentioned": "2026-03-24",
+    "evidence": "url"
+  },
+  "repoMeta": {
+    "stars": 60031,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-14T17:54:00Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

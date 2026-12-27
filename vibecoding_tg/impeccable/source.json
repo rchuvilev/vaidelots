@@ -1,0 +1,23 @@
+{
+  "name": "impeccable",
+  "title": "impeccable",
+  "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+  "repo": "https://github.com/pbakaus/impeccable",
+  "site": "https://impeccable.style",
+  "npm": "https://www.npmjs.com/package/impeccable",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3290"
+    ],
+    "firstMentioned": "2026-06-09",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 131401,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-12-27T00:49:32Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

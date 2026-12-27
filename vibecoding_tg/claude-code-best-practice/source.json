@@ -1,0 +1,23 @@
+{
+  "name": "claude-code-best-practice",
+  "title": "claude-code-best-practice",
+  "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+  "repo": "https://github.com/shanraisshan/claude-code-best-practice",
+  "site": "https://linkedin.com/in/shanraisshan",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2732"
+    ],
+    "firstMentioned": "2026-02-28",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 76240,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-27T06:32:13Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

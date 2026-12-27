@@ -1,0 +1,23 @@
+{
+  "name": "agent-browse",
+  "title": "agent-browse",
+  "description": "Browserbase's official collection of agent skills to access the web.",
+  "repo": "https://github.com/browserbase/skills",
+  "site": "https://www.browserbase.com/SKILL.md",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2002"
+    ],
+    "firstMentioned": "2025-11-07",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 3772,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-12-18T18:13:23Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

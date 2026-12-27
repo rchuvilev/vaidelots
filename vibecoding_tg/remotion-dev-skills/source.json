@@ -1,0 +1,24 @@
+{
+  "name": "remotion-dev-skills",
+  "title": "skills",
+  "description": "Agent Skills",
+  "repo": "https://github.com/remotion-dev/skills",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4073",
+      "https://t.me/vibecoding_tg/4476"
+    ],
+    "firstMentioned": "2026-10-11",
+    "evidence": "url"
+  },
+  "repoMeta": {
+    "stars": 10332,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-12-21T15:11:16Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

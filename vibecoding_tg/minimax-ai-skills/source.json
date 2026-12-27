@@ -1,0 +1,23 @@
+{
+  "name": "minimax-ai-skills",
+  "title": "skills",
+  "description": null,
+  "repo": "https://github.com/MiniMax-AI/skills",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2986"
+    ],
+    "firstMentioned": "2026-04-14",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 14033,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-11-10T15:35:17Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

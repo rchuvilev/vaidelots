@@ -1,0 +1,25 @@
+{
+  "name": "deepseek-harness",
+  "title": "deepseek-harness",
+  "description": "DeepSeek Harness: Everything is a Plugin.",
+  "repo": "https://github.com/deepseek-ai/deepseek-harness",
+  "site": "https://deepseek.com/harness",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3683",
+      "https://t.me/vibecoding_tg/3735",
+      "https://t.me/vibecoding_tg/3946"
+    ],
+    "firstMentioned": "2026-08-13",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 300881,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-26T16:13:33Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

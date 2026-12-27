@@ -1,0 +1,23 @@
+{
+  "name": "vercel-labs-skills",
+  "title": "skills",
+  "description": "The open agent skills tool - npx skills",
+  "repo": "https://github.com/vercel-labs/skills",
+  "site": "https://skills.sh",
+  "npm": "https://www.npmjs.com/package/skills",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3109"
+    ],
+    "firstMentioned": "2026-05-07",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 45270,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-23T06:25:26Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

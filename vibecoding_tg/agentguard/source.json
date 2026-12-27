@@ -1,0 +1,23 @@
+{
+  "name": "agentguard",
+  "title": "AgentGuard",
+  "description": "A+ Grade AI Agent Security Framework - Military-grade protection against prompt injection, command injection, and Unicode bypass attacks",
+  "repo": "https://github.com/numbergroup/AgentGuard",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2781"
+    ],
+    "firstMentioned": "2026-03-07",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 104,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-03-06T22:29:21Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

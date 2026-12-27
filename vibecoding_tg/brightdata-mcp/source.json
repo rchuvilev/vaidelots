@@ -1,0 +1,24 @@
+{
+  "name": "brightdata-mcp",
+  "title": "brightdata-mcp",
+  "description": "A powerful Model Context Protocol (MCP) server that provides an all-in-one solution for public web access.",
+  "repo": "https://github.com/brightdata/brightdata-mcp",
+  "site": "https://brightdata.com/",
+  "npm": "https://www.npmjs.com/package/@brightdata/mcp",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2448",
+      "https://t.me/vibecoding_tg/2737"
+    ],
+    "firstMentioned": "2026-01-16",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 2817,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-23T12:45:33Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

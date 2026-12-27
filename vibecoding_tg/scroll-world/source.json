@@ -1,0 +1,23 @@
+{
+  "name": "scroll-world",
+  "title": "scroll-world",
+  "description": "A skill that turn any brand into a scrollable 3D world landing page",
+  "repo": "https://github.com/oso95/scroll-world",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3500"
+    ],
+    "firstMentioned": "2026-07-16",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 12032,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-07-29T04:44:56Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "cc-mirror",
+  "title": "cc-mirror",
+  "description": "Create multiple isolated Claude Code variants with custom providers (Z.ai, MiniMax, OpenRouter, LiteLLM)",
+  "repo": "https://github.com/numman-ali/cc-mirror",
+  "site": null,
+  "npm": "https://www.npmjs.com/package/cc-mirror",
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2364",
+      "https://t.me/vibecoding_tg/2365"
+    ],
+    "firstMentioned": "2026-01-05",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 2257,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-05-31T20:10:57Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

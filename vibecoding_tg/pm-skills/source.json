@@ -1,0 +1,23 @@
+{
+  "name": "pm-skills",
+  "title": "pm-skills",
+  "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
+  "repo": "https://github.com/phuryn/pm-skills",
+  "site": "https://www.productcompass.pm/p/pm-skills-2-red-team-ship",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2773"
+    ],
+    "firstMentioned": "2026-03-06",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 29000,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-11-08T23:10:04Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

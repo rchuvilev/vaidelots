@@ -1,0 +1,23 @@
+{
+  "name": "emilkowalski-skills",
+  "title": "skills",
+  "description": "Skills for Designers and Engineers.",
+  "repo": "https://github.com/emilkowalski/skills",
+  "site": "https://aiforui.dev/skills",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/3521"
+    ],
+    "firstMentioned": "2026-07-19",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 68511,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-26T23:32:31Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

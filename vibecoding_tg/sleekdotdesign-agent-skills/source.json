@@ -1,0 +1,23 @@
+{
+  "name": "sleekdotdesign-agent-skills",
+  "title": "agent-skills",
+  "description": "Official Sleek agent skill for creating and editing mobile app designs through the REST API. Includes account setup, screenshots and screen HTML.",
+  "repo": "https://github.com/sleekdotdesign/agent-skills",
+  "site": "https://sleek.design/agents",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2865"
+    ],
+    "firstMentioned": "2026-03-26",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 611,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-11-30T13:24:11Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

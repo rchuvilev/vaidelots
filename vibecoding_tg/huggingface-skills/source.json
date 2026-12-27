@@ -1,0 +1,23 @@
+{
+  "name": "huggingface-skills",
+  "title": "skills",
+  "description": "Give your agents the power of the Hugging Face ecosystem",
+  "repo": "https://github.com/huggingface/skills",
+  "site": "https://huggingface.co",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2710"
+    ],
+    "firstMentioned": "2026-02-24",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 11572,
+    "license": "Apache-2.0",
+    "archived": false,
+    "lastPush": "2026-12-17T13:46:03Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "claude-academic-setup",
+  "title": "claude-academic-setup",
+  "description": "Beginner setup for academic researchers using Claude Code and Codex: core skills, safe settings, cross-model review, and a guide to working across many projects.",
+  "repo": "https://github.com/letitbk/claude-academic-setup",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4460"
+    ],
+    "firstMentioned": "2026-11-27",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 249,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-11-25T18:20:31Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

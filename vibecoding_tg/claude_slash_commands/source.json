@@ -1,0 +1,23 @@
+{
+  "name": "claude_slash_commands",
+  "title": "claude_slash_commands",
+  "description": "slash commands for Clade and Codex",
+  "repo": "https://github.com/sterlingcrispin/claude_slash_commands",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2841"
+    ],
+    "firstMentioned": "2026-03-21",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 199,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-03-31T13:51:40Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

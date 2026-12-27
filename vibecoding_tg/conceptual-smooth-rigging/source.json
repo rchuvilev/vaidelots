@@ -1,0 +1,23 @@
+{
+  "name": "conceptual-smooth-rigging",
+  "title": "conceptual-smooth-rigging",
+  "description": "Blender rigging workflow, deformation checks and a worked orc parkour scene.",
+  "repo": "https://github.com/gokayfem/conceptual-smooth-rigging",
+  "site": null,
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4763"
+    ],
+    "firstMentioned": "2026-12-26",
+    "evidence": "text"
+  },
+  "repoMeta": {
+    "stars": 196,
+    "license": null,
+    "archived": false,
+    "lastPush": "2026-12-25T22:11:45Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

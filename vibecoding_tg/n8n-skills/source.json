@@ -1,0 +1,23 @@
+{
+  "name": "n8n-skills",
+  "title": "n8n-skills",
+  "description": "n8n skillset for Claude Code to build flawless n8n workflows",
+  "repo": "https://github.com/czlonkowski/n8n-skills",
+  "site": "https://www.n8n-skills.com",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/2130"
+    ],
+    "firstMentioned": "2025-12-09",
+    "evidence": "url+text"
+  },
+  "repoMeta": {
+    "stars": 6854,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-12-08T23:02:32Z"
+  },
+  "fetchedAt": "2026-12-27"
+}

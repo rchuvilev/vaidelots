@@ -1,0 +1,23 @@
+{
+  "name": "motion-graphics-skills",
+  "title": "motion-graphics-skills",
+  "description": "13 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator.",
+  "repo": "https://github.com/charlie947/motion-graphics-skills",
+  "site": "https://charliehills.substack.com",
+  "npm": null,
+  "discoveredVia": {
+    "channel": "https://t.me/vibecoding_tg",
+    "posts": [
+      "https://t.me/vibecoding_tg/4073"
+    ],
+    "firstMentioned": "2026-10-11",
+    "evidence": "url"
+  },
+  "repoMeta": {
+    "stars": 1160,
+    "license": "MIT",
+    "archived": false,
+    "lastPush": "2026-10-11T08:44:11Z"
+  },
+  "fetchedAt": "2026-12-27"
+}
