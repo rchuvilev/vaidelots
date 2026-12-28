@@ -5,392 +5,392 @@
  "skillEntries": 5254,
  "files": [
   {
-   "file": "Build|AI Agent Engineering|Integration Engineer.json",
+   "file": "Build|AI_Agent_Engineering|Integration_Engineer.json",
    "domain": "Build",
    "discipline": "AI Agent Engineering",
    "role": "Integration Engineer",
    "count": 890
   },
   {
-   "file": "General|Unclassified|General-purpose - Utility.json",
+   "file": "General|Unclassified|General-purpose-Utility.json",
    "domain": "General",
    "discipline": "Unclassified",
    "role": "General-purpose / Utility",
    "count": 757
   },
   {
-   "file": "Build|AI Agent Engineering|Agent - Prompt Engineer.json",
+   "file": "Build|AI_Agent_Engineering|Agent-Prompt_Engineer.json",
    "domain": "Build",
    "discipline": "AI Agent Engineering",
    "role": "Agent / Prompt Engineer",
    "count": 368
   },
   {
-   "file": "Run|Infrastructure & Operations|Cloud Engineer.json",
+   "file": "Run|Infrastructure_&_Operations|Cloud_Engineer.json",
    "domain": "Run",
    "discipline": "Infrastructure & Operations",
    "role": "Cloud Engineer",
    "count": 264
   },
   {
-   "file": "Assure|Quality & Security|QA - Test Engineer.json",
+   "file": "Assure|Quality_&_Security|QA-Test_Engineer.json",
    "domain": "Assure",
    "discipline": "Quality & Security",
    "role": "QA / Test Engineer",
    "count": 174
   },
   {
-   "file": "Build|Software Engineering|Graphics - Creative Coder.json",
+   "file": "Build|Software_Engineering|Graphics-Creative_Coder.json",
    "domain": "Build",
    "discipline": "Software Engineering",
    "role": "Graphics / Creative Coder",
    "count": 171
   },
   {
-   "file": "Build|Software Engineering|Frontend Developer.json",
+   "file": "Build|Software_Engineering|Frontend_Developer.json",
    "domain": "Build",
    "discipline": "Software Engineering",
    "role": "Frontend Developer",
    "count": 145
   },
   {
-   "file": "Shape|Product & Design|Content & Media Producer.json",
+   "file": "Shape|Product_&_Design|Content_&_Media_Producer.json",
    "domain": "Shape",
    "discipline": "Product & Design",
    "role": "Content & Media Producer",
    "count": 136
   },
   {
-   "file": "Data|Data & AI|ML - AI Engineer.json",
+   "file": "Data|Data_&_AI|ML-AI_Engineer.json",
    "domain": "Data",
    "discipline": "Data & AI",
    "role": "ML / AI Engineer",
    "count": 132
   },
   {
-   "file": "Data|Data & AI|Knowledge - Research Analyst.json",
+   "file": "Data|Data_&_AI|Knowledge-Research_Analyst.json",
    "domain": "Data",
    "discipline": "Data & AI",
    "role": "Knowledge / Research Analyst",
    "count": 128
   },
   {
-   "file": "Run|Infrastructure & Operations|DevOps Engineer.json",
+   "file": "Run|Infrastructure_&_Operations|DevOps_Engineer.json",
    "domain": "Run",
    "discipline": "Infrastructure & Operations",
    "role": "DevOps Engineer",
    "count": 111
   },
   {
-   "file": "Run|Infrastructure & Operations|SRE - Platform Engineer.json",
+   "file": "Run|Infrastructure_&_Operations|SRE-Platform_Engineer.json",
    "domain": "Run",
    "discipline": "Infrastructure & Operations",
    "role": "SRE / Platform Engineer",
    "count": 109
   },
   {
-   "file": "Build|AI Agent Engineering|Agent Session Operator.json",
+   "file": "Build|AI_Agent_Engineering|Agent_Session_Operator.json",
    "domain": "Build",
    "discipline": "AI Agent Engineering",
    "role": "Agent Session Operator",
    "count": 103
   },
   {
-   "file": "Shape|Product & Design|Document Specialist.json",
+   "file": "Shape|Product_&_Design|Document_Specialist.json",
    "domain": "Shape",
    "discipline": "Product & Design",
    "role": "Document Specialist",
    "count": 101
   },
   {
-   "file": "Grow|Business & Growth|Marketing Manager.json",
+   "file": "Grow|Business_&_Growth|Marketing_Manager.json",
    "domain": "Grow",
    "discipline": "Business & Growth",
    "role": "Marketing Manager",
    "count": 97
   },
   {
-   "file": "Assure|Quality & Security|Compliance - Risk Officer.json",
+   "file": "Assure|Quality_&_Security|Compliance-Risk_Officer.json",
    "domain": "Assure",
    "discipline": "Quality & Security",
    "role": "Compliance / Risk Officer",
    "count": 94
   },
   {
-   "file": "Lead|Engineering Management|Engineering Manager - Tech Lead.json",
+   "file": "Lead|Engineering_Management|Engineering_Manager-Tech_Lead.json",
    "domain": "Lead",
    "discipline": "Engineering Management",
    "role": "Engineering Manager / Tech Lead",
    "count": 91
   },
   {
-   "file": "Shape|Product & Design|UX-UI Designer.json",
+   "file": "Shape|Product_&_Design|UX-UI_Designer.json",
    "domain": "Shape",
    "discipline": "Product & Design",
    "role": "UX/UI Designer",
    "count": 91
   },
   {
-   "file": "Build|Software Engineering|Backend Developer.json",
+   "file": "Build|Software_Engineering|Backend_Developer.json",
    "domain": "Build",
    "discipline": "Software Engineering",
    "role": "Backend Developer",
    "count": 87
   },
   {
-   "file": "Build|Software Engineering|Game Developer.json",
+   "file": "Build|Software_Engineering|Game_Developer.json",
    "domain": "Build",
    "discipline": "Software Engineering",
    "role": "Game Developer",
    "count": 83
   },
   {
-   "file": "Assure|Quality & Security|Security Engineer.json",
+   "file": "Assure|Quality_&_Security|Security_Engineer.json",
    "domain": "Assure",
    "discipline": "Quality & Security",
    "role": "Security Engineer",
    "count": 81
   },
   {
-   "file": "Data|Data & AI|Data Analyst.json",
+   "file": "Data|Data_&_AI|Data_Analyst.json",
    "domain": "Data",
    "discipline": "Data & AI",
    "role": "Data Analyst",
    "count": 76
   },
   {
-   "file": "Shape|Product & Design|Technical Writer.json",
+   "file": "Shape|Product_&_Design|Technical_Writer.json",
    "domain": "Shape",
    "discipline": "Product & Design",
    "role": "Technical Writer",
    "count": 73
   },
   {
-   "file": "Data|Data & AI|Research Scientist (domain).json",
+   "file": "Data|Data_&_AI|Research_Scientist_(domain).json",
    "domain": "Data",
    "discipline": "Data & AI",
    "role": "Research Scientist (domain)",
    "count": 71
   },
   {
-   "file": "Assure|Quality & Security|Penetration Tester.json",
+   "file": "Assure|Quality_&_Security|Penetration_Tester.json",
    "domain": "Assure",
    "discipline": "Quality & Security",
    "role": "Penetration Tester",
    "count": 68
   },
   {
-   "file": "Build|Software Engineering|Mobile Developer.json",
+   "file": "Build|Software_Engineering|Mobile_Developer.json",
    "domain": "Build",
    "discipline": "Software Engineering",
    "role": "Mobile Developer",
    "count": 61
   },
   {
-   "file": "Assure|Quality & Security|Code Reviewer.json",
+   "file": "Assure|Quality_&_Security|Code_Reviewer.json",
    "domain": "Assure",
    "discipline": "Quality & Security",
    "role": "Code Reviewer",
    "count": 56
   },
   {
-   "file": "Shape|Product & Design|Product Manager.json",
+   "file": "Shape|Product_&_Design|Product_Manager.json",
    "domain": "Shape",
    "discipline": "Product & Design",
    "role": "Product Manager",
    "count": 52
   },
   {
-   "file": "Grow|Business & Growth|Operations - Back-office.json",
+   "file": "Grow|Business_&_Growth|Operations-Back-office.json",
    "domain": "Grow",
    "discipline": "Business & Growth",
    "role": "Operations / Back-office",
    "count": 51
   },
   {
-   "file": "Build|Software Engineering|Software Craftsperson.json",
+   "file": "Build|Software_Engineering|Software_Craftsperson.json",
    "domain": "Build",
    "discipline": "Software Engineering",
    "role": "Software Craftsperson",
    "count": 47
   },
   {
-   "file": "Run|Infrastructure & Operations|Network Engineer.json",
+   "file": "Run|Infrastructure_&_Operations|Network_Engineer.json",
    "domain": "Run",
    "discipline": "Infrastructure & Operations",
    "role": "Network Engineer",
    "count": 47
   },
   {
-   "file": "Data|Data & AI|Data Engineer.json",
+   "file": "Data|Data_&_AI|Data_Engineer.json",
    "domain": "Data",
    "discipline": "Data & AI",
    "role": "Data Engineer",
    "count": 43
   },
   {
-   "file": "Grow|Business & Growth|Sales - BizDev.json",
+   "file": "Grow|Business_&_Growth|Sales-BizDev.json",
    "domain": "Grow",
    "discipline": "Business & Growth",
    "role": "Sales / BizDev",
    "count": 42
   },
   {
-   "file": "Build|Software Engineering|Systems - Low-level Engineer.json",
+   "file": "Build|Software_Engineering|Systems-Low-level_Engineer.json",
    "domain": "Build",
    "discipline": "Software Engineering",
    "role": "Systems / Low-level Engineer",
    "count": 38
   },
   {
-   "file": "Grow|Business & Growth|SEO Specialist.json",
+   "file": "Grow|Business_&_Growth|SEO_Specialist.json",
    "domain": "Grow",
    "discipline": "Business & Growth",
    "role": "SEO Specialist",
    "count": 31
   },
   {
-   "file": "Data|Data & AI|Data Scientist.json",
+   "file": "Data|Data_&_AI|Data_Scientist.json",
    "domain": "Data",
    "discipline": "Data & AI",
    "role": "Data Scientist",
    "count": 30
   },
   {
-   "file": "Grow|Business & Growth|Personal Assistant.json",
+   "file": "Grow|Business_&_Growth|Personal_Assistant.json",
    "domain": "Grow",
    "discipline": "Business & Growth",
    "role": "Personal Assistant",
    "count": 28
   },
   {
-   "file": "Run|Infrastructure & Operations|Database Administrator.json",
+   "file": "Run|Infrastructure_&_Operations|Database_Administrator.json",
    "domain": "Run",
    "discipline": "Infrastructure & Operations",
    "role": "Database Administrator",
    "count": 28
   },
   {
-   "file": "Shape|Product & Design|Learning & Enablement Specialist.json",
+   "file": "Shape|Product_&_Design|Learning_&_Enablement_Specialist.json",
    "domain": "Shape",
    "discipline": "Product & Design",
    "role": "Learning & Enablement Specialist",
    "count": 27
   },
   {
-   "file": "Reason|Problem Solving|Analytical Problem Solver.json",
+   "file": "Reason|Problem_Solving|Analytical_Problem_Solver.json",
    "domain": "Reason",
    "discipline": "Problem Solving",
    "role": "Analytical Problem Solver",
    "count": 26
   },
   {
-   "file": "Reason|Problem Solving|Decision Facilitator.json",
+   "file": "Reason|Problem_Solving|Decision_Facilitator.json",
    "domain": "Reason",
    "discipline": "Problem Solving",
    "role": "Decision Facilitator",
    "count": 21
   },
   {
-   "file": "Shape|Product & Design|Product Analyst (Growth).json",
+   "file": "Shape|Product_&_Design|Product_Analyst_(Growth).json",
    "domain": "Shape",
    "discipline": "Product & Design",
    "role": "Product Analyst (Growth)",
    "count": 21
   },
   {
-   "file": "Grow|Business & Growth|Business Analyst.json",
+   "file": "Grow|Business_&_Growth|Business_Analyst.json",
    "domain": "Grow",
    "discipline": "Business & Growth",
    "role": "Business Analyst",
    "count": 18
   },
   {
-   "file": "Grow|Business & Growth|Pricing & Monetization Strategist.json",
+   "file": "Grow|Business_&_Growth|Pricing_&_Monetization_Strategist.json",
    "domain": "Grow",
    "discipline": "Business & Growth",
    "role": "Pricing & Monetization Strategist",
    "count": 13
   },
   {
-   "file": "Lead|Engineering Management|Project - Delivery Manager.json",
+   "file": "Lead|Engineering_Management|Project-Delivery_Manager.json",
    "domain": "Lead",
    "discipline": "Engineering Management",
    "role": "Project / Delivery Manager",
    "count": 13
   },
   {
-   "file": "Shape|Product & Design|Product Strategist.json",
+   "file": "Shape|Product_&_Design|Product_Strategist.json",
    "domain": "Shape",
    "discipline": "Product & Design",
    "role": "Product Strategist",
    "count": 13
   },
   {
-   "file": "Shape|Product & Design|UX Researcher.json",
+   "file": "Shape|Product_&_Design|UX_Researcher.json",
    "domain": "Shape",
    "discipline": "Product & Design",
    "role": "UX Researcher",
    "count": 10
   },
   {
-   "file": "Build|Software Engineering|Full-stack Developer.json",
+   "file": "Build|Software_Engineering|Full-stack_Developer.json",
    "domain": "Build",
    "discipline": "Software Engineering",
    "role": "Full-stack Developer",
    "count": 7
   },
   {
-   "file": "Govern|Legal & Compliance|Privacy & Regulatory Officer.json",
+   "file": "Govern|Legal_&_Compliance|Privacy_&_Regulatory_Officer.json",
    "domain": "Govern",
    "discipline": "Legal & Compliance",
    "role": "Privacy & Regulatory Officer",
    "count": 5
   },
   {
-   "file": "Grow|Business & Growth|Accounting - Billing Operations.json",
+   "file": "Grow|Business_&_Growth|Accounting-Billing_Operations.json",
    "domain": "Grow",
    "discipline": "Business & Growth",
    "role": "Accounting / Billing Operations",
    "count": 5
   },
   {
-   "file": "Lead|Engineering Management|Program - Portfolio Lead.json",
+   "file": "Lead|Engineering_Management|Program-Portfolio_Lead.json",
    "domain": "Lead",
    "discipline": "Engineering Management",
    "role": "Program / Portfolio Lead",
    "count": 5
   },
   {
-   "file": "Reason|Problem Solving|Incident Investigator.json",
+   "file": "Reason|Problem_Solving|Incident_Investigator.json",
    "domain": "Reason",
    "discipline": "Problem Solving",
    "role": "Incident Investigator",
    "count": 4
   },
   {
-   "file": "Govern|Legal & Compliance|Legal Counsel (Contracts & IP).json",
+   "file": "Govern|Legal_&_Compliance|Legal_Counsel_(Contracts_&_IP).json",
    "domain": "Govern",
    "discipline": "Legal & Compliance",
    "role": "Legal Counsel (Contracts & IP)",
    "count": 3
   },
   {
-   "file": "Grow|Business & Growth|Financial Analyst (FP&A).json",
+   "file": "Grow|Business_&_Growth|Financial_Analyst_(FP&A).json",
    "domain": "Grow",
    "discipline": "Business & Growth",
    "role": "Financial Analyst (FP&A)",
    "count": 3
   },
   {
-   "file": "Lead|Engineering Management|Executive - Founder Advisor.json",
+   "file": "Lead|Engineering_Management|Executive-Founder_Advisor.json",
    "domain": "Lead",
    "discipline": "Engineering Management",
    "role": "Executive / Founder Advisor",
    "count": 3
   },
   {
-   "file": "Grow|Business & Growth|Fundraising - Investor Relations.json",
+   "file": "Grow|Business_&_Growth|Fundraising-Investor_Relations.json",
    "domain": "Grow",
    "discipline": "Business & Growth",
    "role": "Fundraising / Investor Relations",
