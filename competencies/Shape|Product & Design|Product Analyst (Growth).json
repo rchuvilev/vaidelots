@@ -1,0 +1,30 @@
+{
+ "domain": "Shape",
+ "discipline": "Product & Design",
+ "role": "Product Analyst (Growth)",
+ "path": "Shape|Product & Design|Product Analyst (Growth)",
+ "count": 21,
+ "skills": [
+  "ab-test-analysis",
+  "ab-testing",
+  "aso",
+  "brainstorm-experiments-existing",
+  "cohort-analysis",
+  "cro",
+  "customer-research",
+  "da-anomaly-analysis",
+  "doc-chaser-lite",
+  "form-cro",
+  "llm-evaluation",
+  "ml-engineer",
+  "north-star-metric",
+  "onboarding-cro",
+  "oss-alternatives",
+  "page-cro",
+  "popup-cro",
+  "popups",
+  "referral-program",
+  "signup",
+  "signup-flow-cro"
+ ]
+}

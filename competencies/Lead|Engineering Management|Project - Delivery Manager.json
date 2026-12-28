@@ -1,0 +1,22 @@
+{
+ "domain": "Lead",
+ "discipline": "Engineering Management",
+ "role": "Project / Delivery Manager",
+ "path": "Lead|Engineering Management|Project / Delivery Manager",
+ "count": 13,
+ "skills": [
+  "agile-product-owner",
+  "daily-meeting-update",
+  "diagram-generator",
+  "gws-workflow-standup-report",
+  "issue-triage",
+  "jira",
+  "jira-integration (everything-claude-code)",
+  "monthly",
+  "obsidian-bases (obsidian-skills)",
+  "persona-team-lead",
+  "sprint-plan",
+  "task-decomposition",
+  "verification-gates"
+ ]
+}

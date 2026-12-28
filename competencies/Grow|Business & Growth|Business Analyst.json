@@ -1,0 +1,27 @@
+{
+ "domain": "Grow",
+ "discipline": "Business & Growth",
+ "role": "Business Analyst",
+ "path": "Grow|Business & Growth|Business Analyst",
+ "count": 18,
+ "skills": [
+  "benchmark (everything-claude-code)",
+  "benchmark-checklist",
+  "benchmark-fp-fn-audit",
+  "benchmark-methodology (everything-claude-code)",
+  "benchmark-optimization-loop",
+  "business-model",
+  "competitive-platform-analysis (everything-claude-code)",
+  "competitive-report-structure (everything-claude-code)",
+  "forecast-accuracy-review",
+  "market-research (everything-claude-code)",
+  "market-research-reports (claude-code-templates)",
+  "market-research-reports (claude-scientific-skills)",
+  "pytdc (claude-scientific-skills)",
+  "review-forecast",
+  "skill-development (claude-code-templates)",
+  "survey-design",
+  "swot-analysis",
+  "waypoint-bio"
+ ]
+}

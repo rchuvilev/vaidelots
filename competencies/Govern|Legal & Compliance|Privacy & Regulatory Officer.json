@@ -1,0 +1,14 @@
+{
+ "domain": "Govern",
+ "discipline": "Legal & Compliance",
+ "role": "Privacy & Regulatory Officer",
+ "path": "Govern|Legal & Compliance|Privacy & Regulatory Officer",
+ "count": 5,
+ "skills": [
+  "clinical-reports (claude-code-templates)",
+  "fda-consultant-specialist",
+  "fda-database",
+  "gdpr-dsgvo-expert",
+  "iso-standards-readiness"
+ ]
+}

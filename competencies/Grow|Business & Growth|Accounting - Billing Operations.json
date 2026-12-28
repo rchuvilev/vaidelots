@@ -1,0 +1,14 @@
+{
+ "domain": "Grow",
+ "discipline": "Business & Growth",
+ "role": "Accounting / Billing Operations",
+ "path": "Grow|Business & Growth|Accounting / Billing Operations",
+ "count": 5,
+ "skills": [
+  "invoice-organizer (awesome-claude-skills)",
+  "invoice-organizer (claude-code-templates)",
+  "quickbooks-automation",
+  "returns-reverse-logistics (everything-claude-code)",
+  "xero-automation"
+ ]
+}

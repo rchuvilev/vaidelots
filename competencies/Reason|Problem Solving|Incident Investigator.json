@@ -1,0 +1,13 @@
+{
+ "domain": "Reason",
+ "discipline": "Problem Solving",
+ "role": "Incident Investigator",
+ "path": "Reason|Problem Solving|Incident Investigator",
+ "count": 4,
+ "skills": [
+  "digital-forensics",
+  "error-recovery",
+  "recipe-post-mortem-setup",
+  "why"
+ ]
+}

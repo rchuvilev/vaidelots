@@ -1,0 +1,30 @@
+{
+ "domain": "Reason",
+ "discipline": "Problem Solving",
+ "role": "Decision Facilitator",
+ "path": "Reason|Problem Solving|Decision Facilitator",
+ "count": 21,
+ "skills": [
+  "academic-paper-reviewer",
+  "advisor",
+  "architecture (antigravity-kit)",
+  "architecture (claude-code-templates)",
+  "architecture-decision-records (claude-code-templates)",
+  "architecture-decision-records (everything-claude-code)",
+  "claude",
+  "codex (claude-academic-setup)",
+  "consciousness-council",
+  "context-and-decisions",
+  "council (everything-claude-code)",
+  "council-multi-model",
+  "cto-advisor",
+  "domain-modeling",
+  "ecc-council",
+  "grill-with-docs",
+  "identify-assumptions-existing",
+  "llm-council (codex-skills)",
+  "llm-council (dair-academy-plugins)",
+  "treatment-plans (claude-scientific-skills)",
+  "verification-gates"
+ ]
+}

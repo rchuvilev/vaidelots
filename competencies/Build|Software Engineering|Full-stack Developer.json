@@ -1,0 +1,16 @@
+{
+ "domain": "Build",
+ "discipline": "Software Engineering",
+ "role": "Full-stack Developer",
+ "path": "Build|Software Engineering|Full-stack Developer",
+ "count": 7,
+ "skills": [
+  "agent-architecture-audit (everything-claude-code)",
+  "app-builder (antigravity-kit)",
+  "app-builder (claude-code-templates)",
+  "hono",
+  "nextjs-app-router-patterns",
+  "senior-fullstack",
+  "sveltekit"
+ ]
+}
